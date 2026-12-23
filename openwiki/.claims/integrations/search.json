@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:3ab8cd5c946358447e8bfde5eeb74c181433dbd629387daf735f132fb9955d4a",
+  "claims": [
+    {
+      "id": "claim_3b4501f88220459fa067cd4559e7dc23",
+      "statement": "Hexo's hexo-generator-searchdb plugin creates a public/search.xml file that indexes each post's title, URL, and full HTML content.",
+      "evidence": [
+        {
+          "resource": "repo://_config.yml#L109-L114",
+          "version": "repo-lines-v1:sha256:6d01a14d5211754b7303ed8a8815b09a3b655ebb9154f9c96d6750a481e59b22:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTc3YzY0Njk4MjVhYjY4MTcxNGE5NDY5MzE0MjViODRmZDZkZmI4MmU0YzYxMWYxYjg4MDVkZjgwNTNiYTM5NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTMwZmRiN2NhMzU0ZDUyZjQ1ZTc2Yjc4OTI2MjJiODg0NmQ3ODk4ZmQ5Nzg1YjdiMjQ4YTNlMzk4MTAxNGZlMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzM2NmVkZDJiOWNkMGNiNDBhYzY5NmE0N2M5MGQ3YWNkZmE2YmE4YzRiOTFmZDgyMjIxOTc4ZmY0YTZiMWNkNyJ9"
+        },
+        {
+          "resource": "repo://package.json#L22-L22",
+          "version": "repo-lines-v1:sha256:09b790f6a74db19b0adb69940315959f94fc67f024cb28e551fe7c33c4f2eff4:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDliNzkwZjZhNzRkYjE5YjBhZGI2OTk0MDMxNTk1OWY5NGZjNjdmMDI0Y2IyOGU1NTFmZTdjMzNjNGYyZWZmNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDliNzkwZjZhNzRkYjE5YjBhZGI2OTk0MDMxNTk1OWY5NGZjNjdmMDI0Y2IyOGU1NTFmZTdjMzNjNGYyZWZmNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGZmYzM0Y2FkMGVhZTAzN2UxNmU2MmY3ZTNkNWFmYWI5MjQ2M2I4NTJjOTM1MGU4YzljOGY1NTNiMDg2ZWNjYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzdkMWZjYzE5NDgyYjNmOWNiZDcxYmUyOWFjMjExZmVkY2FiZDdmYmI1MDBlYTYzNmNkZmQ1ZjgwNjdiODVmNSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-11T03:39:23.039Z"
+  }
+}

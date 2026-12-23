@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:422609d7f9d7bd5659ea58c945f70fc1b25844e7dae62a61ba2b4adc4c853cd2",
+  "claims": [
+    {
+      "id": "claim_39da2881b1ff45a99444f9d8f64d32d0",
+      "statement": "Hexo reads source files from the source/ directory, parses Front‑matter, and passes the data to theme templates for rendering.",
+      "evidence": [
+        {
+          "resource": "repo://_config.yml#L24-L24",
+          "version": "repo-lines-v1:sha256:87a3a977e026d81e5ce20de81c22879862c233de7e92a1340c871ce739de5049:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODdhM2E5NzdlMDI2ZDgxZTVjZTIwZGU4MWMyMjg3OTg2MmMyMzNkZTdlOTJhMTM0MGM4NzFjZTczOWRlNTA0OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODdhM2E5NzdlMDI2ZDgxZTVjZTIwZGU4MWMyMjg3OTg2MmMyMzNkZTdlOTJhMTM0MGM4NzFjZTczOWRlNTA0OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGVmNjJkNDlkNDEwOTM1ZWZmNTY5YmU1ZTVmZjQ3ZDVhYjc1NTcxZDAxMzRmNWMwYzNlNTU2ZmE2YjMzY2ZhNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjIwMTZjZWYwYWJhMTFkM2ZmY2ZmNDg2NWVkY2UyZjg4MzFiMDlhYmMyYzE0ODRiMmNhNWQ4OWFiN2MxN2EzMyJ9"
+        },
+        {
+          "resource": "repo://_config.yml#L25-L25",
+          "version": "repo-lines-v1:sha256:ca5216545fdf3e03290c61f02901402f96f7b6bd4ed91e4c9b0f2cf3382649b9:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2E1MjE2NTQ1ZmRmM2UwMzI5MGM2MWYwMjkwMTQwMmY5NmY3YjZiZDRlZDkxZTRjOWIwZjJjZjMzODI2NDliOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2E1MjE2NTQ1ZmRmM2UwMzI5MGM2MWYwMjkwMTQwMmY5NmY3YjZiZDRlZDkxZTRjOWIwZjJjZjMzODI2NDliOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjM5NTBjMWI2MTU3NThjZjUwNDEzNTY1YzQ2MjUyYjJkOTMyZjZlMzVkMDM2NGQ0YmJiZDhmNmI3MzQ5OGU4NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDBmNTM3Yjg0NWNmODFlMWZlYmJjZDhlZmIxZTU4MmMxMTY1NGNiYTBlOTMxZGYyMjcxNThkZjY5MjQxNmYzMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_62419a7461a34372a277b3a95bc901d8",
+      "statement": "The Landscape theme provides layout templates (e.g., themes/landscape/layout/layout.ejs), static assets (e.g., themes/landscape/source/css/style.styl), and language files (themes/landscape/languages/default.yml) that are combined with site configuration during generation.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/languages/default.yml",
+          "version": "repo-file-v1:sha256:f82fddfc928f8ea1d402bcd451d8ca6ea0761501ca959c38b322657856fb578f"
+        },
+        {
+          "resource": "repo://themes/landscape/layout/layout.ejs",
+          "version": "repo-file-v1:sha256:804c934e260eacd22282564031380669ec1ff77612817199181695fa62dfa813"
+        },
+        {
+          "resource": "repo://themes/landscape/source/css/style.styl",
+          "version": "repo-file-v1:sha256:eb212578832776aec95dbd3b9b32069f8272fce8342548e85d81b9a7f7e2be3d"
+        }
+      ]
+    },
+    {
+      "id": "claim_eb646ad0011f408a83094bfa7cdf3401",
+      "statement": "Running `hexo generate` (or the `vercel-build` npm script) invokes Hexo’s generator plugins to produce HTML from Markdown and copies static assets into the public/ directory.",
+      "evidence": [
+        {
+          "resource": "repo://package.json#L10-L10",
+          "version": "repo-lines-v1:sha256:e3252dc2c92e20fcd45549af5fea7ce563144a0ecc746f8aa2b7042f32e0f620:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTMyNTJkYzJjOTJlMjBmY2Q0NTU0OWFmNWZlYTdjZTU2MzE0NGEwZWNjNzQ2ZjhhYTJiNzA0MmYzMmUwZjYyMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTMyNTJkYzJjOTJlMjBmY2Q0NTU0OWFmNWZlYTdjZTU2MzE0NGEwZWNjNzQ2ZjhhYTJiNzA0MmYzMmUwZjYyMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzFlOTExMjNmYjlmZTI0NjRhYTJmNDg5NjFiNmE0MDU1NTY2ZjJhOTQyNGI1OWUyYjQ3MmVlNjM1MjgzYTRhZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjYwY2RhMjc4M2YzZGNhZDA2YjVhMWQwYjM4M2VlYjYwNWYzNTJhZjM1Y2RmNWE0MGU4NTk0MWU5MThkY2Q1NSJ9"
+        },
+        {
+          "resource": "repo://package.json#L6-L6",
+          "version": "repo-lines-v1:sha256:2d4736524ce7fc1ce921a8648437410b67da74b63ad10a91811a638e6a91227b:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmQ0NzM2NTI0Y2U3ZmMxY2U5MjFhODY0ODQzNzQxMGI2N2RhNzRiNjNhZDEwYTkxODExYTYzOGU2YTkxMjI3YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmQ0NzM2NTI0Y2U3ZmMxY2U5MjFhODY0ODQzNzQxMGI2N2RhNzRiNjNhZDEwYTkxODExYTYzOGU2YTkxMjI3YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmM5ZDEwYzAzYWQyNTg2MzQzZjdkMDUwYmJiZjViZTI2ZWE0NmUyNjIxZWViN2UyYWM5NGFiYjE1NTc4OTNhYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzFlOTExMjNmYjlmZTI0NjRhYTJmNDg5NjFiNmE0MDU1NTY2ZjJhOTQyNGI1OWUyYjQ3MmVlNjM1MjgzYTRhZCJ9"
+        },
+        {
+          "resource": "repo://public/index.html",
+          "version": "repo-file-v1:sha256:6b78e0417a5c8945debc9ecf28ea785db2aea992407af6e8953010d22cf9862a"
+        }
+      ]
+    },
+    {
+      "id": "claim_73082aeabed14a9dbec21653cdfa421d",
+      "statement": "The public/ directory contains the complete static site (HTML, XML, CSS, JS, images) ready to be served by any HTTP server.",
+      "evidence": [
+        {
+          "resource": "repo://public/css/style.css",
+          "version": "repo-file-v1:sha256:f9374ebbe4850dcb98ec9588754c4ad3a7aa1ba352a54e9fbd7a1abc15bc604c"
+        },
+        {
+          "resource": "repo://public/robots.txt",
+          "version": "repo-file-v1:sha256:15780930ae5b6789b73eace76026a9b52cafe809fa7343254101c3f245eb85d1"
+        },
+        {
+          "resource": "repo://public/sitemap.xml",
+          "version": "repo-file-v1:sha256:3c5e59192da4f54f6e716b597306b6f10a62c536d6edd1e0c353398b7f8f4686"
+        }
+      ]
+    },
+    {
+      "id": "claim_5a362c03184b4f57bfb5a0d29ac09d81",
+      "statement": "Vercel uses vercel.json to run the build command (`pnpm run vercel-build`) and deploys the contents of the public/ directory as the static site output.",
+      "evidence": [
+        {
+          "resource": "repo://vercel.json",
+          "version": "repo-file-v1:sha256:aa4869d775cc807bd784ab5171781e80e94e3c07922e50a196185f93b4e55d67"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-11T03:39:23.039Z"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:f3cc387ba06d6772f04d7962d80ac951ac99ec218d15c4174c5b14769574c424",
+  "claims": [
+    {
+      "id": "claim_86e453dd6ade4bc8a83ed1964b25e857",
+      "statement": "The feed settings in _config.yml (lines 116-123) enable the Atom feed generator, set format to atom, output file to atom.xml, limit to 20 recent posts, include full content truncated to 140 characters.",
+      "evidence": [
+        {
+          "resource": "repo://_config.yml#L116-L123",
+          "version": "repo-lines-v1:sha256:a25db819ea4fc07662c5831c24df7f36a542e54cba56963e0f1cd7220ed970ea:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjEzMDk4YTllODdhODMyOTA3ZjI0NTkwZDcwZDQ1ODQzOWIyZDg4MzczMWQ0NzZhZTFkNTc5MmU0N2NhZmZhMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2VlYzA5NGZhMDUxMTM5ZmZlZmIzZWRlMWU5ZmI2OWMwNzRmMjZhNWY5ZTQ3YzBhYjYwYjFmNDcwZDI2NzA0MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2M1MjI5MGNlMzIyOWRjYzAzZDJiOTUwZDhiYjJjNjQwYTEzMDY4NTU4Nzk4OWFiZThkNzU0NWM4MzkwOGNhOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjg2ODI2YzA0ZWExZTJiMTc2NGFhZWIyMTE2MDI1Mjk5NWY1YzY4YjNjY2VkYzQ0MjRmNjc2NDA5YWE3NDQ2ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_16d4dffe3ffa45debaae6505faef6125",
+      "statement": "The sitemap setting in _config.yml (lines 126-127) specifies the sitemap output file as sitemap.xml.",
+      "evidence": [
+        {
+          "resource": "repo://_config.yml#L126-L127",
+          "version": "repo-lines-v1:sha256:ea8e5b3cecb849e21dd2cc04fa4fedb94a3de7c3ad31c09fec7c55554aee6ffe:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2UwNjIyYzBmYjVjNmI5OTllMzc3ZTc3YTcyZTEzMDUyNDMxZWViMGE4ZDYyMGQxMTFiM2MzMmUzYzQ3OWJhOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzBlNTVhMDg2YTUxYjBjYTdiOTZkODBiN2JjNDgwN2UxNzQ1YzQ4Y2I5MmJkYjViMzczMmEyMmRjZjM4ZDllMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmYxMDU2YzE1YjM4MzVmZDY2NmY2NzlhZDg0YmFmMDVkNzQyMzZiZmVjMGNlYWNiMmFlNjlhYjVmODgwNWQ1NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c913e512553040598bfb00adedb97dd9",
+      "statement": "The generated file public/atom.xml is a valid Atom 1.0 feed containing a feed element with site metadata and multiple entry elements for blog posts.",
+      "evidence": [
+        {
+          "resource": "repo://public/atom.xml#L1-L15",
+          "version": "repo-lines-v1:sha256:c362090cebd8da6fd3ba6d3f7d89e77bb38ffad58ff4bed3f37bb02de494c590:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQzOGRmYjA5MGQ3YjE5MTgyNjY5OTA4YTg5MTE4NjM2OGQ0YWY1YjAxOWE5ZTcxNjhlNGMwOGM5MjgyN2I1NGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJkNzk0NzdjMWZhOTVjMDZjYTE3YThmZmI5ZGUxM2NkZGU2YjJmZWZiZThlZWI2NmNmZDlkZTRiZjcwMjcwN2YiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjU1ZDg3MjFjZTBmMzk1ZTc0MzgyMzJlMjY3ODU0MWE0ZGY3OTkwYjY5NWQ0Yjc4MDA1MjAxYzQyNjA0MjE4NmQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5dec6d5c3fd240e8a3f49a7f63fc6de1",
+      "statement": "The generated file public/sitemap.xml adheres to the Sitemap 0.9 schema, with each url entry containing loc, lastmod, changefreq, and priority child elements.",
+      "evidence": [
+        {
+          "resource": "repo://public/sitemap.xml#L4-L12",
+          "version": "repo-lines-v1:sha256:d7c667573b43b59c65b38faf388d338ee6930f8cd9740bf9906aff69dd4572e8:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWZmNDBjMWEzOWNjOWFlZTQzMmMyMDU5OGNiOWVhMDY2NWFiZTc1YjZhOGEyMDE3YTFkZjZkMDFiNDYzYmVhOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODg1NWM2MTE5NjYwYzYxNGQyODU1NTRlNTE3NjkwNjZlOTRmY2I3NWZmMjE1Y2NjMmZhNmI0ODM4YjE4NzU2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjk5ZTQ3MjQzNWQyOGI1NDRjNTRkY2MxZGZjYzdhMTJkMmNhNjg2OWJjMjM0MDkzNThjODYxNzA1NzYwMmMzMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTZkMzE0NTgzMDhjYmM4N2Y3ZTFmMDU5NzIyZTcyNzZjZTk5MzQ2Njg2ZjA1Njk4YmE2M2JmMmI5OTVmZDAxYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_2dc007311e0e41caa830287e605fb755",
+      "statement": "The hexo-generator-feed and hexo-generator-sitemap packages are listed as dependencies in package.json, indicating they are installed for site generation.",
+      "evidence": [
+        {
+          "resource": "repo://package.json#L20-L23",
+          "version": "repo-lines-v1:sha256:15cb27fb3faea897a340603314b7b8e986e0ebd20fa71939c5c9c51e3321b1b1:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWMzNzQwNGY2NGNjM2MwNWEyOGY4NDQ5ODYzZjJjYThhNzdjNjkyOTJjNmM2NjUzNGVmYWYyYjllN2YyZTE1MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWI5MDhhMjBiOTg0MWZiNTk5ZDdjNjA5ZmExYzZjOGU2YTRlYWI5MDM5MWVlNmVmOGMzNzBiOTcyOGE0OWIyYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmU5ZjUxMzc1NWQ1ZTBlMDg5MTIwYWIxOGMxODRhOWQyMGEzNmMyZTgwODQ2OTVhMWJkYTc3M2M4ODZmZDgxYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjUxODQ1MmU5N2VmMzVhMTdkNjVmNmEwZjRkYTE2MDNlNDI1OGE3N2IzNTU3NGU4MzE3YTA5MDE0M2Q1MmZjNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3f5b14aa689947d2925dca54eaa45bd7",
+      "statement": "The Vercel configuration vercel.json sets buildCommand to \"pnpm run vercel-build\" (which runs hexo generate) and outputDirectory to \"public\", so the output of hexo generate—including atom.xml and sitemap.xml—is placed in the public directory for deployment.",
+      "evidence": [
+        {
+          "resource": "repo://vercel.json#L2-L3",
+          "version": "repo-lines-v1:sha256:691497c28be08ae1c6d4810fdab4468fa2406df71d384cf90b3475153dcd28fb:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTRjZGI1YWJlNTk1ZjQ3ZmZmNWJkNzk0MTM2MDI4NGE1NzA5NjEyZGMzMTYyMTRiODM3NWMwN2QzYzMyYTUwYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjg2ZWI4ZWI5NmFjYWE1YTAwN2FmYzk0NGMyMjg1ODliYjc4MDdmZjA1MzIxZmRjOGVkZWFiZWQyNTZkMWRkYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjEsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODNlYWU3ZTZhNGQzYzcxYmNjOTYzMjhjNTE5ZmJhMjk0MWVlNDg2OTY4YTZkNjMyMmZiMDhjZWI0NGUzZWZkNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTIyZmFhNTM1YmQyZWEzZDUyZTc0MWVkNDU0NDM1YjdmZTQ5ZTgzNTg2ZTk0M2Q5OGQ4MmJiZmIyNGQxZjVjNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_9fb2c5d1e9834f86831d90933bf63daf",
+      "statement": "After deployment, the Atom feed and sitemap are accessible at https://jingtaiblog.vercel.app/atom.xml and https://jingtaiblog.vercel.app/sitemap.xml respectively, because the public directory is served as the site root.",
+      "evidence": [
+        {
+          "resource": "repo://public/atom.xml#L1-L2",
+          "version": "repo-lines-v1:sha256:09dadf36fd3bd8a1de23e656ef86c4eb5c6ff194c2432b7c834fd199f54c3b93:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDM4ZGZiMDkwZDdiMTkxODI2Njk5MDhhODkxMTg2MzY4ZDRhZjViMDE5YTllNzE2OGU0YzA4YzkyODI3YjU0ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDVlNGE1NDdhMTkxOWFiZjQ0ZDU1ZjQ1ODk2MzEwMWNiYjNkNDJlMWE5YTQ0MWU0ZjAxMmVhNDg2ZDc4NzBkYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDM3MGM0ZGQwNDVmOGQwM2RjY2EyMDJhNTVhNWM0ZGYxYmFjOGM0NDUwMmE0YjdiOTIxZWFjMzExZDUyYjcxNCJ9"
+        },
+        {
+          "resource": "repo://public/sitemap.xml#L1-L2",
+          "version": "repo-lines-v1:sha256:bec4fb00203f722d88c9f205ed3319b30b6fc6f98d0688a0d3b96bdc72ac2db8:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGViNjQxZGNjZjEwNjBjZjgyODMxNzc4YWIwNGIyNzBiOTdiMjQ3ODBkMDg5NWQ1YjAwZDRlYjIxN2ZjOGExZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDYwYTc5Y2QxMzI3Zjc4YTNmOGUyYjAxNDZmYmQzNDIzYTU4MTFlOTlkY2JhNjY4N2JkYTQ4Yjc4OTliYTg0NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzEzY2UzOTUzZjk2YjA1NDQ5MTc0MGYzNmUyNGRiMTAzOTU4NjJlMjFhZWE2ZTkyOGM2MDMzYTY1OTE4MzRiMyJ9"
+        },
+        {
+          "resource": "repo://vercel.json#L3-L3",
+          "version": "repo-lines-v1:sha256:686eb8eb96acaa5a007afc944c228589bb7807ff05321fdc8edeabed256d1dda:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjg2ZWI4ZWI5NmFjYWE1YTAwN2FmYzk0NGMyMjg1ODliYjc4MDdmZjA1MzIxZmRjOGVkZWFiZWQyNTZkMWRkYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjg2ZWI4ZWI5NmFjYWE1YTAwN2FmYzk0NGMyMjg1ODliYjc4MDdmZjA1MzIxZmRjOGVkZWFiZWQyNTZkMWRkYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDY4MzlkMDhmNWU5ZjkzOTY1MjI1NDg5ZTk1M2FhODM4MjEzNTI4OGVlNjRmYjA2YzNhZWE0OGNjNzVhNzg0ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTIyZmFhNTM1YmQyZWEzZDUyZTc0MWVkNDU0NDM1YjdmZTQ5ZTgzNTg2ZTk0M2Q5OGQ4MmJiZmIyNGQxZjVjNSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-11T03:39:23.039Z"
+  }
+}

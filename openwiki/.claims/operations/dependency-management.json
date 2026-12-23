@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:d0de08e23a25aeb635553b4523ace7a5425915fd1a3b4805ab9aa05a359cbb8d",
+  "claims": [
+    {
+      "id": "claim_6d67da71520b4778a51b9e7b32c15efc",
+      "statement": "项目使用 pnpm 作为包管理器。",
+      "evidence": [
+        {
+          "resource": "repo://pnpm-lock.yaml",
+          "version": "repo-file-v1:sha256:1de2f43e81d7cf5f705877850f4f30fb5dc66509f1f91add8434882e6953c9ae"
+        }
+      ]
+    },
+    {
+      "id": "claim_159e8dc7015c4ddeb5cd0c91db4ececb",
+      "statement": "在 package.json 中，hexo 依赖的版本范围为 ^8.0.0。",
+      "evidence": [
+        {
+          "resource": "repo://package.json#L16-L17",
+          "version": "repo-lines-v1:sha256:693657c23177d6585e9b28d9adea0359b58289a903c36f587e6da70437749317:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmEzYjQ2OWQ5ZTA5NzU3MjI0NjY2NzM0YzllZjdiMjU0ZDg4NTM0ZjVkNWJiNzA5ODk2MDgwNWM1NTNkYzMwNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTIyYzQxNGNhMGUyZWFjZTNlMDM0NzU0ODU0OGUyNzE0NjgwMDZiYmMwNGM0MDNiOGI3YThkM2Y1MzQ5MjllYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjhkZjg2NjJmNGMyMTM4ZGM3NDc2NjgxMjMzOTI1MTg0YjAwYjZkMzk5MjgyM2I3OTZmZDliZjUxYzNkNTEzZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjI1YTAzNjhiNmZmN2ViZDIzNWVhNmJhMzAwMTlhMzQ2MTdhM2JlNmY2NGQ1YTJhMmQ0Yjk5ODM2NmJiOGZiYyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4894e4e2cdc14e2bb9a7aa94c263a552",
+      "statement": "pnpm-lock.yaml 中记录的 hexo 锁定版本为 8.1.2。",
+      "evidence": [
+        {
+          "resource": "repo://pnpm-lock.yaml#L11-L13",
+          "version": "repo-lines-v1:sha256:1b0a620bc789bd09149d6e751daa28e11102c29de5883430f8de91b3e68d3b0b:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmViM2RjZmU0OTBiMjE0ZjI5NDcyNWI3NWI3YmYyYTk5ZGY4MzVkMDI0MWYyODg0NzBkYmFiMDU5MDYwMmM3MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDMxMDgxYmMzY2EyY2NiYTlmMzhjZjRkM2RmODBkZDFlMzllZWQ1OWIyYTkxOGRiMzA0M2Q2NGIwNTFmYjU3OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDRkNTY2NDFiY2JhOTVmNDJlZDc5MGMxMWQyZWJjMmY1MGEyNWVjNjNkZWI0NDEyZjM5ZDBlZmNiNjU0YzVmOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2MwNmIyYzFjZDgwMzVhYjFjNTNjZmUyYzdhNWQ4MzIyMzhmMTc2OWY0OGYwMTQzY2E3ZjZjZDQ2Y2YzYTg3OSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d6abcee24a2f4f31a12ee2abaa9eba27",
+      "statement": "package.json 中的 hexo.version 字段显式声明了当前使用的 Hexo 版本为 8.1.2。",
+      "evidence": [
+        {
+          "resource": "repo://package.json#L13-L14",
+          "version": "repo-lines-v1:sha256:c5dc173efdd787bbcf77cb8108c84024c8ea3c9f849919bd3d7be337e6b86181:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGE1MjkzYjIwYmRiM2M0NmJhZDQwMGZkNzcwOTM1OGYwMzJjMzA2OWJhYTNhYmMxMWVlMTM2YzE5Zjk1ZDU1OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWQ5NzU3MzdlNTk3MDU2OWNlYmI3ZTIwOTdiZGE2Yjk5YzI0NmJmNGIyMzJhYWFiMjgyOWVlYzQzOTczZmI2ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTk1YzUwZTkzODY0NjlhYTVmNTJhYWJlYzhkOTZhMTA3ODZmOWU2MjAwZmE4MGI5YTgxYmMzYWNhZTI3MjcyNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmFjYWJmYmNlZDEzMjJhYzkzOTdhODkwYzViMWIwYjM5MmVhNjE0ZWQ0MmNmZDhjMjYzMDFkNTQzMjBjNTNkMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_bd8bdb1d48574d6696ee3482eeb53c13",
+      "statement": "在 package.json 中，hexo-theme-landscape 依赖的版本范围为 ^1.0.0。",
+      "evidence": [
+        {
+          "resource": "repo://package.json#L29-L29",
+          "version": "repo-lines-v1:sha256:ce569c7e300c79e53ce5c529a0dc8c662fd731d13b624d9c072decb15a6ecfb8:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2U1NjljN2UzMDBjNzllNTNjZTVjNTI5YTBkYzhjNjYyZmQ3MzFkMTNiNjI0ZDljMDcyZGVjYjE1YTZlY2ZiOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2U1NjljN2UzMDBjNzllNTNjZTVjNTI5YTBkYzhjNjYyZmQ3MzFkMTNiNjI0ZDljMDcyZGVjYjE1YTZlY2ZiOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzUxNjE3NTQzZGJhMDFmMWFjYWM2MWFmMjkzNjMzZTJmYjEwMWE0ZTZkNmUzZWQ3ZWIxNTNlYmVhOTEwYmRkZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGY3MzlhMDZjMWNiYjEyNDRlMzM2M2QzOGJjZjlmYTUwY2U4NGZlZDM5OWMyMTkzYTNjN2YwOGQ1OTkxOGIyYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_057860762ded4193a7075f06dd6d75b4",
+      "statement": "pnpm-lock.yaml 中记录的 hexo-theme-landscape 锁定版本为 1.1.0。",
+      "evidence": [
+        {
+          "resource": "repo://pnpm-lock.yaml#L47-L49",
+          "version": "repo-lines-v1:sha256:99af4c0997ee63369c181447a66e0d6c43acedcadc643da284db92c375666b3b:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmIwZWViYjM5ZWQ4OTI1ZDYxY2I0NTY0MGVlNWEyODhkYTM1MWQ1ODJmMDZmYTk0NDg3N2MzOWZkMDkxZGE0MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjUyNmVkNjlkZGZkNTAzZWZmZmE2NmFiYzQ2MTYxM2FiOWViZjY3MTQ0OTM3NDEyNjdlOGY3MzkyYmYxNWViZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODM1NTEwMWMzYzIzOGE4NTc1ZjgzODM2NjgwNDE5MmY2MDE3NjQ3NTRmZjE1NzY0M2EwNDcxOTMxYjgxM2UwNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTc5ZTA1YjBhYWQzYzcwMGE3MmI0NTVlOGYzMDYyNjI0YjdlMTIzNjI2ZmJiNzBhNzVhYzcxNWFkYjVlMWQwZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c0d737dd7e9b410f8f2168e8470188b1",
+      "statement": "主题目录 themes/landscape/package.json 声明了版本 1.1.0。",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/package.json#L3-L3",
+          "version": "repo-lines-v1:sha256:f27f98b0f95eb1764c2109626915bbedbf227ec1888493f2d3e01040d1949e25:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjI3Zjk4YjBmOTVlYjE3NjRjMjEwOTYyNjkxNWJiZWRiZjIyN2VjMTg4ODQ5M2YyZDNlMDEwNDBkMTk0OWUyNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjI3Zjk4YjBmOTVlYjE3NjRjMjEwOTYyNjkxNWJiZWRiZjIyN2VjMTg4ODQ5M2YyZDNlMDEwNDBkMTk0OWUyNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDYyYzc4ZWRiZTBiZWUxZjVlZDUxN2I2NTQyMzViMmZhMGEzOWIzNGE4YjQ4MmU1NGU0NzUyYWM3MTRiMjRjOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmJkYWI5NDE3MjQ5ODczMmZhZTY0ZDE2ZWRkMDUwY2E2YzEzNGE1Yjg2ODc3Yzk3ODYzNTUwYjEzMTM3MzBlZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fabc51149c5d4176b9cc3ed336e0c06a",
+      "statement": "pnpm lock file 为所有依赖记录了精确版本，确保确定性安装。",
+      "evidence": [
+        {
+          "resource": "repo://pnpm-lock.yaml",
+          "version": "repo-file-v1:sha256:1de2f43e81d7cf5f705877850f4f30fb5dc66509f1f91add8434882e6953c9ae"
+        }
+      ]
+    },
+    {
+      "id": "claim_a4096185b8534f5493ddf7c7835f63db",
+      "statement": "package.json 中定义了脚本：build (hexo generate)、clean (hexo clean)、deploy (hexo deploy)、server (hexo server)、preview (hexo server)、vercel-build (hexo generate)。",
+      "evidence": [
+        {
+          "resource": "repo://package.json#L5-L11",
+          "version": "repo-lines-v1:sha256:bf3b7908148eb0a7cf75ec3a3550c00bbe48ffea3b70ede83e3200c0db7d1585:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQ4MzNkNTk0OWMwM2E0MGNhOTUyNDkxNjEwYTY2NTk2NDRiM2FhNDY2MzYyZjc5OTAyMGRiZjE5ODE1NDdkYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWQ5Mjg5ODQwN2UzOWMwOTViNzg3M2FiOTQwMzg1NzM2Njg0M2YxOTEwM2E4NGUxNGMyMjMzMDFiNzEwZDU1NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzBlZmMzNzUzOGM1NDNiZGExNmU4NzAwZmVmZjIwZWYwOTUwOGZkOGEyNTAzMDM2ZGZlYzc0NTFhZjA0OWJjOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzM4NWY2MWQ0N2I1MzM3MWIyODQ3MmVhYzYzOGU1OGU3ZDM0MDNhNWNkMjFlOTE2ZTY5MThkNTFjZjgwNjI4OSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-11T03:39:23.039Z"
+  }
+}

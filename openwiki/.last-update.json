@@ -1,0 +1,8 @@
+{
+  "updatedAt": "2026-10-11T04:00:28.732Z",
+  "command": "init",
+  "gitHead": "5d8894247fccf3746122d020b7e8871d481fc83a",
+  "model": "nvidia/nemotron-3-super-120b-a12b",
+  "status": "complete",
+  "language": "zh-CN"
+}

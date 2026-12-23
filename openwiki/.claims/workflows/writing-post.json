@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:cf70c57912242da43f0144435c1094d96532e51b7d0cf0c3b7a15ef246c38122",
+  "claims": [
+    {
+      "id": "claim_50805896aa5948f29d2efa4c9ac8964d",
+      "statement": "文章文件必须放置在 source/_posts/ 目录中。",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L14-L14",
+          "version": "repo-lines-v1:sha256:9a501480fd115a6cdb34590472c033622f0c28a0af257f15b5f208c741e99c62:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWE1MDE0ODBmZDExNWE2Y2RiMzQ1OTA0NzJjMDMzNjIyZjBjMjhhMGFmMjU3ZjE1YjVmMjA4Yzc0MWU5OWM2MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWE1MDE0ODBmZDExNWE2Y2RiMzQ1OTA0NzJjMDMzNjIyZjBjMjhhMGFmMjU3ZjE1YjVmMjA4Yzc0MWU5OWM2MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWUwZDc5NDM1NzdhMGQ3Y2Y3MzQ4YTU1NDYzYzRkNWI2OThlNmE0M2YxZDNmZjEwZjMwN2VkZTE0ODk3NzVlMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjA3ODc2NjI3MWYyMWZiMDRkZmM4MjY3ZTUxNDg3NTMzZjlkZjE2ZWY3ODc1ODE5ZWNhNTRiOTI1OWQ0OWRhZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fac3b870c0d548e99ea33aea438ede31",
+      "statement": "文章文件名遵循 YYYY-MM-DD-title.md 格式。",
+      "evidence": [
+        {
+          "resource": "repo://source/_posts/2026-06-29-README.md",
+          "version": "repo-file-v1:sha256:7cdd13e7e7dbfd584adda6fb43ff9a731d912ed5b405caef8ac167f4f6acece9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c96a937674bd42549b13c6b217ff040a",
+      "statement": "每篇文章的前置元数据必须包含 title 和 date 字段；建议补充 tags 和 categories。",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L17-L17",
+          "version": "repo-lines-v1:sha256:6646bbcfd22f52e21ab57002021e2383ecd0d00cb5d5a78c22c08f8549e66964:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjY0NmJiY2ZkMjJmNTJlMjFhYjU3MDAyMDIxZTIzODNlY2QwZDAwY2I1ZDVhNzhjMjJjMDhmODU0OWU2Njk2NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjY0NmJiY2ZkMjJmNTJlMjFhYjU3MDAyMDIxZTIzODNlY2QwZDAwY2I1ZDVhNzhjMjJjMDhmODU0OWU2Njk2NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTdlNmFkYzJmM2VjNzI2Y2QzMmMyYjE4Y2M5ZDc5M2NiOWI3MjZmOTJjMDA3MTM0Nzc4M2JhNmM0MjE4ZTYzMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTIxM2RlMmJmNmI0YTg4N2QwYzExMDVmMDQxZmM4N2YxMzNlOTY3N2YxZDgxOWZlMTkzMmVkNzgyZGY1MzZkYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_e09e027101c74ba48b61f4bc97bd06a8",
+      "statement": "使用 <!--more--> 标记可以控制文章摘要的生成位置。",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L19-L19",
+          "version": "repo-lines-v1:sha256:011ae1a033b1ef5d242efa60dccb5e7d53cf0408b75d7576a90c6a035a96ff6b:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDExYWUxYTAzM2IxZWY1ZDI0MmVmYTYwZGNjYjVlN2Q1M2NmMDQwOGI3NWQ3NTc2YTkwYzZhMDM1YTk2ZmY2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDExYWUxYTAzM2IxZWY1ZDI0MmVmYTYwZGNjYjVlN2Q1M2NmMDQwOGI3NWQ3NTc2YTkwYzZhMDM1YTk2ZmY2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWM4YWNkMmIzNWE2YWVhMDJhN2NlZjIyYjVkNGMxYjJkMjNhNTNlYTI0NmI4NWIwZDAzOWZlYTM0MGViMzE2MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDVlMGFhYzY3NmY2MDE5YzIxOWQwYmQ4YzVhODQ0OTQ2Y2YxNDc1MmMwMjY0MGU2MjQ5MTUyYmI2MGRlZjZkMSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-11T03:39:23.039Z"
+  }
+}

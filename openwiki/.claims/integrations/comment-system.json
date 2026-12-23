@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:482293b9962c653fca139e04a63dc169822c5b2cf1805bfbc24cff4c63a3a57a",
+  "claims": [
+    {
+      "id": "claim_0fc128e945ec4883bbaf7a069958f0e2",
+      "statement": "The Landscape theme provides a Valine configuration section under the `valine` key with options for enable, appId, appKey, notify, verify, pageSize, avatar, lang, placeholder, and guest_info.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/_config.yml#L86-L96",
+          "version": "repo-lines-v1:sha256:034261179bd82f4a039df087128addba7c39a90ac12024ffc18b564f0522b927:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdjYzUxNDIwZDE5NGY3MTlmNzdkMTVhYmZiYTBiNDdmMTA2YzdhZmY4Y2UzMWRmODY0ZjViZWU0ODBjOGQzY2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI2OTdiZGRmYTExYzdiMjFmNzE2ZGIwOTU0NmM0YjY4ZjFhYzU4YTBlOTAwN2VkNzBhZGZhMWU0Njc5ZTkxYzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImNhZjUwZTRhNDQ5OWY5N2JkODljNjJiMTc3YjJmMzFkMTRhZDJkNDczZTVhZDNlMTJhZDZjOTg2MTQ1YjBiNTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_bc62cbe6cc7441afae4085876b1c6ef2",
+      "statement": "The Valine comment system is loaded in the footer only when theme.valine.enable is true and both theme.valine.appId and theme.valine.appKey are non-empty strings.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/layout/_partial/after-footer.ejs#L498-L498",
+          "version": "repo-lines-v1:sha256:fe97b0d5256beedda25f49ea426cf6782928da6e68e162955b59f442000119d4:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmU5N2IwZDUyNTZiZWVkZGEyNWY0OWVhNDI2Y2Y2NzgyOTI4ZGE2ZTY4ZTE2Mjk1NWI1OWY0NDIwMDAxMTlkNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmU5N2IwZDUyNTZiZWVkZGEyNWY0OWVhNDI2Y2Y2NzgyOTI4ZGE2ZTY4ZTE2Mjk1NWI1OWY0NDIwMDAxMTlkNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTg1ODgxZjQ2MWM1OGVmZWE1NDYzYzM5MjZkN2Y0YWNmZTVkMDRjMWE5MzNiNzE0MTNlZDljMDlkNDdkMjMyMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWYwNzI1ZWQzZjg1MjMzOWQwM2U5ZTdjMmYyNGEyM2U2ZjU0NjliNjM2YmI1MmJiMDkxNmUxMDQyZWI0YjBiNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_237ecdb790764e699eb93d08f06a2e40",
+      "statement": "When the Valine loading condition is satisfied, the theme includes the Valine library from the jsDelivr CDN at version 1.3.10.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/layout/_partial/after-footer.ejs#L499-L499",
+          "version": "repo-lines-v1:sha256:cee2d44084ee9ec50abe75fa94f6ae64d4e92407b3a5eebabdaa31fa24379282:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2VlMmQ0NDA4NGVlOWVjNTBhYmU3NWZhOTRmNmFlNjRkNGU5MjQwN2IzYTVlZWJhYmRhYTMxZmEyNDM3OTI4MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2VlMmQ0NDA4NGVlOWVjNTBhYmU3NWZhOTRmNmFlNjRkNGU5MjQwN2IzYTVlZWJhYmRhYTMxZmEyNDM3OTI4MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2M5NjMwNmZkYmMxNWVlYjM2MjQ1NWMyZjE5MmU1MTdkN2Q2MGY2ZTY1ZmJmNGFiZTYyMzgwNmIzMGQ5YzFiYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTI1MjU3NjQwMGRmOTllODI5ZDBjMDA3ZWNlMzdkY2Q0YzcyMWE0ZWQ3NDQwMWNmZTIyMWY4MTA2NjczN2QxNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c3e5f86a968a459ab4939b01d27bf125",
+      "statement": "The article template renders a container for Valine comments (with class 'vcomment') only when theme.valine.enable is true.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/layout/_partial/article.ejs#L61-L61",
+          "version": "repo-lines-v1:sha256:f0e5d78fd7a82900ae5bf99a7efc7800169ce9b9c872934cd15c26bae46196ac:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjBlNWQ3OGZkN2E4MjkwMGFlNWJmOTlhN2VmYzc4MDAxNjljZTliOWM4NzI5MzRjZDE1YzI2YmFlNDYxOTZhYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjBlNWQ3OGZkN2E4MjkwMGFlNWJmOTlhN2VmYzc4MDAxNjljZTliOWM4NzI5MzRjZDE1YzI2YmFlNDYxOTZhYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzg0ZmM4ZDBiMzk3ZGQzODA2MjRkNWMyODVlYzNkZTFlMGNjMzc0NzlhZTZmMmUzMjI4NzFlYjNlNmNjOTliMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2EwOTk0N2NlMmMwOTEyMDRkMDRiNzBiMjAwNjBkODFjYzEyNzk4MTE2OGYwZjJjYThmYWIyYzg2Y2I4NDQzOSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_e687055f3bbd4981b91dd122e916ed21",
+      "statement": "The Valine initialization script uses theme configuration values for appId, appKey, placeholder, pageSize, avatar, lang, notify, verify, and guest_info.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/layout/_partial/after-footer.ejs#L501-L516",
+          "version": "repo-lines-v1:sha256:c0c44fd2ed82248852ba795ae58cfd1349b930cb077d3ccb6195560aee582b76:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE4NzMwZDkwZDYxNjY3ZGU5OTYyNWNiYzUwN2IwOTE3YmFkYWU4OGFiMTljY2M1Mjc4NzJkZmRhMTVlZjNmN2UiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE1Nzg2NTZmZjU5ZWQxMzAwY2VlYzA4ZmYyYjA2ZGY0MGNlNDVlZDJiMDNmYzkzMjAwMGRlNTMxMGZhM2NmNmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFjZjUxZmI5NTAzYTVkNGMwMWQ4MDE1ZDAyZDFjYzQ1NWVlNGI4Y2IwMTA3ZGFjZDMwMmYwNWQ0MTBjMGYxY2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjViZmI2ZGFlNThlZjRiYmYzNWVmMmNmY2Q1ZTVkYWQ5NWZmOGExZDM2YTUwOGE2OGVjYzU5NTU4YTE2MTFmODIifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-11T03:39:23.039Z"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:708c767ef2a9e976f083d1ca0ba84c4ecc605ee656c782dc36aa7d173581dce3",
+  "claims": [
+    {
+      "id": "claim_479f6b30550649d2b1d85bb83f916e6f",
+      "statement": "The blog is deployed to Vercel by pushing changes to the main branch of the Git repository.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L21-L28",
+          "version": "repo-lines-v1:sha256:4a8c2c2c2ef8e202b44a5f101adcda3cba8572736f25b2aafeaf13d442bd3d3d:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWE3YWQ3NTZhYjA2ZjMxNzk4MDliODg2ZDMxZTc4ZTVkZWY3NjdlOTQ1OTA0ZWVjYWQ3MTA3YWVmODI0OTFlNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTIxM2RlMmJmNmI0YTg4N2QwYzExMDVmMDQxZmM4N2YxMzNlOTY3N2YxZDgxOWZlMTkzMmVkNzgyZGY1MzZkYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmY2NjFkMGQ0ZTZjMmIzMjJkYzg2OTMxMzQ0ZjdjNzY1MGFiOWNmYTI3NjZlNDdmNDIxYjdkNGY2NjBlOWM2NyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_212b1fbe263f4d8b9dbd729a4617e938",
+      "statement": "Vercel automatically triggers a build upon detecting a push to the main branch.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L27-L27",
+          "version": "repo-lines-v1:sha256:cf088b78782cccf3eb23e6d3d0acec012a28ba8ef22ef24470cafd1e7f19b142:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2YwODhiNzg3ODJjY2NmM2ViMjNlNmQzZDBhY2VjMDEyYTI4YmE4ZWYyMmVmMjQ0NzBjYWZkMWU3ZjE5YjE0MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2YwODhiNzg3ODJjY2NmM2ViMjNlNmQzZDBhY2VjMDEyYTI4YmE4ZWYyMmVmMjQ0NzBjYWZkMWU3ZjE5YjE0MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDRlNzg2YzMxMTI2Y2M1ZjUyZDY5ZmM4NTU0ODM4NjhmMzYzOWYyOGJkOGZlNWRiOTM5YzI1ZmRlYzdlY2IxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjRjZmU0NzE0YWJhZjhmYmQ3ZjQyYjE5ODczMzY5MTllZmUzMWZmZjdkZWVjZmNiZWY0NDNiMDNlYTk3MjUyNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_cbb754b3b7234287b92230ec3027d4ef",
+      "statement": "The build command is defined in vercel.json as \"pnpm run vercel-build\".",
+      "evidence": [
+        {
+          "resource": "repo://vercel.json#L2-L2",
+          "version": "repo-lines-v1:sha256:54cdb5abe595f47fff5bd7941360284a5709612dc316214b8375c07d3c32a50a:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTRjZGI1YWJlNTk1ZjQ3ZmZmNWJkNzk0MTM2MDI4NGE1NzA5NjEyZGMzMTYyMTRiODM3NWMwN2QzYzMyYTUwYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTRjZGI1YWJlNTk1ZjQ3ZmZmNWJkNzk0MTM2MDI4NGE1NzA5NjEyZGMzMTYyMTRiODM3NWMwN2QzYzMyYTUwYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjEsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODNlYWU3ZTZhNGQzYzcxYmNjOTYzMjhjNTE5ZmJhMjk0MWVlNDg2OTY4YTZkNjMyMmZiMDhjZWI0NGUzZWZkNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjMyMzM0ZTE4NzE0MjBlNTA2MzE4YTJiNTBmNjczODllODc5NWRkMTY0NDZkODViNjE2NTY3NDE3ZjdhNmNlZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_8f63607e657a4e2bbe582b65f8a0102c",
+      "statement": "The output directory for the build is defined in vercel.json as \"public\".",
+      "evidence": [
+        {
+          "resource": "repo://vercel.json#L3-L3",
+          "version": "repo-lines-v1:sha256:686eb8eb96acaa5a007afc944c228589bb7807ff05321fdc8edeabed256d1dda:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjg2ZWI4ZWI5NmFjYWE1YTAwN2FmYzk0NGMyMjg1ODliYjc4MDdmZjA1MzIxZmRjOGVkZWFiZWQyNTZkMWRkYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjg2ZWI4ZWI5NmFjYWE1YTAwN2FmYzk0NGMyMjg1ODliYjc4MDdmZjA1MzIxZmRjOGVkZWFiZWQyNTZkMWRkYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDY4MzlkMDhmNWU5ZjkzOTY1MjI1NDg5ZTk1M2FhODM4MjEzNTI4OGVlNjRmYjA2YzNhZWE0OGNjNzVhNzg0ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTIyZmFhNTM1YmQyZWEzZDUyZTc0MWVkNDU0NDM1YjdmZTQ5ZTgzNTg2ZTk0M2Q5OGQ4MmJiZmIyNGQxZjVjNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fdc277da4b764cd88a5cad0c61341458",
+      "statement": "The \"vercel-build\" script in package.json executes \"hexo generate\".",
+      "evidence": [
+        {
+          "resource": "repo://package.json#L10-L10",
+          "version": "repo-lines-v1:sha256:e3252dc2c92e20fcd45549af5fea7ce563144a0ecc746f8aa2b7042f32e0f620:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTMyNTJkYzJjOTJlMjBmY2Q0NTU0OWFmNWZlYTdjZTU2MzE0NGEwZWNjNzQ2ZjhhYTJiNzA0MmYzMmUwZjYyMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTMyNTJkYzJjOTJlMjBmY2Q0NTU0OWFmNWZlYTdjZTU2MzE0NGEwZWNjNzQ2ZjhhYTJiNzA0MmYzMmUwZjYyMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzFlOTExMjNmYjlmZTI0NjRhYTJmNDg5NjFiNmE0MDU1NTY2ZjJhOTQyNGI1OWUyYjQ3MmVlNjM1MjgzYTRhZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjYwY2RhMjc4M2YzZGNhZDA2YjVhMWQwYjM4M2VlYjYwNWYzNTJhZjM1Y2RmNWE0MGU4NTk0MWU5MThkY2Q1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3c567fa79a7c46f8b4e96688e5433f32",
+      "statement": "Vercel deploys the contents of the public directory as a static website.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L24-L25",
+          "version": "repo-lines-v1:sha256:a75a3dc8869361d044b562aa21e3d17d824df00b85d0c0fdc3e86734dc89550d:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ4YWQwOTkyMDQyOTViMTBiZTQwMjlmYjBiZmY4OGUzOTNjMjUyMjM3OTBmZGNiYzFiODk5N2IyMjM3ODQ4NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdjMDZjNTYxZDVjMzI3MzQzNjg1MjY4YTQ2YjMzOTFmMzk5OGVlZTg5MGQyYmU1MWYwZDIxY2M0YTUzYWU2ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjA4NTQ0ZWZjYzhlMmMxYWZkMDZlZDUwMWJkNzY1NGRlMWM2MTBkMDdlYzIwMGY3MTg5NWFiYjVkZWU2ZDJlZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDNkOWEwMTcyYjkwNjE2ZmUxYzAwMzJmMDg4NGZlNWFjZjczYTZiZmZmYWVmMDY0NDI1ZGU0MTc4MzUwNjY0MyJ9"
+        },
+        {
+          "resource": "repo://vercel.json#L3-L3",
+          "version": "repo-lines-v1:sha256:686eb8eb96acaa5a007afc944c228589bb7807ff05321fdc8edeabed256d1dda:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjg2ZWI4ZWI5NmFjYWE1YTAwN2FmYzk0NGMyMjg1ODliYjc4MDdmZjA1MzIxZmRjOGVkZWFiZWQyNTZkMWRkYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjg2ZWI4ZWI5NmFjYWE1YTAwN2FmYzk0NGMyMjg1ODliYjc4MDdmZjA1MzIxZmRjOGVkZWFiZWQyNTZkMWRkYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDY4MzlkMDhmNWU5ZjkzOTY1MjI1NDg5ZTk1M2FhODM4MjEzNTI4OGVlNjRmYjA2YzNhZWE0OGNjNzVhNzg0ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTIyZmFhNTM1YmQyZWEzZDUyZTc0MWVkNDU0NDM1YjdmZTQ5ZTgzNTg2ZTk0M2Q5OGQ4MmJiZmIyNGQxZjVjNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4a5043f80901437c97dea6f605f38e65",
+      "statement": "Local development can use \"pnpm server\" for preview and \"pnpm build\" to generate static files.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L12-L13",
+          "version": "repo-lines-v1:sha256:e35abffbedf4809bd4be41f8fcb3c05be1a4f3341f0eb5669b5613f95b732357:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjYzODE4ZTBjN2I0NmZlYmE3NTllZTcxYzgwMzMyMDk5MGZmZjMzMmE4NzNmYmIwNzdhZTlmZWMzZWY5NzBiYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDUxMjYzNDY1NjI4OGU3NmMyZWE4ZjA1NThlN2ExYWY1NjhiMGI5MzI2N2UyMDEwZjNhY2VkMjdhMjAwMTVlOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDliZmYwN2IzZjE2MjFmMGYzODVmMzE5ZGQ4OWUyMmNmYWY2NTM0NjljNWVlMGVhYTMzYzcxZTRkOTdiNjlhNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTdlNmFkYzJmM2VjNzI2Y2QzMmMyYjE4Y2M5ZDc5M2NiOWI3MjZmOTJjMDA3MTM0Nzc4M2JhNmM0MjE4ZTYzMSJ9"
+        },
+        {
+          "resource": "repo://README.md#L23-L24",
+          "version": "repo-lines-v1:sha256:c2ca547b31e081cb25c31c6c2c5433d01da3a336f5c00a182a1866924b17b974:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWRlMmY1MzI4ZWU2ZTgwNTBlOGFhZmQ4ZGM4NjlhMDY5Y2Q5NTg0ZWRhYWY1NGZlNTg5ZDczYzNiN2RjZDc5OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ4YWQwOTkyMDQyOTViMTBiZTQwMjlmYjBiZmY4OGUzOTNjMjUyMjM3OTBmZGNiYzFiODk5N2IyMjM3ODQ4NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDVlMGFhYzY3NmY2MDE5YzIxOWQwYmQ4YzVhODQ0OTQ2Y2YxNDc1MmMwMjY0MGU2MjQ5MTUyYmI2MGRlZjZkMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDJjYTgwNTUzZDY0MWJhMjEyYjgyZDYyMzAwNDU5NDBhNWI5MTA3NWI2MjBiMTAzNTIwNjM2NjJjZWZmMzc1YiJ9"
+        },
+        {
+          "resource": "repo://package.json#L5-L6",
+          "version": "repo-lines-v1:sha256:916a049dc440efba1efebe8f1675001fe7847d932c8aa7f7f5674a10ff6dbb8c:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQ4MzNkNTk0OWMwM2E0MGNhOTUyNDkxNjEwYTY2NTk2NDRiM2FhNDY2MzYyZjc5OTAyMGRiZjE5ODE1NDdkYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmQ0NzM2NTI0Y2U3ZmMxY2U5MjFhODY0ODQzNzQxMGI2N2RhNzRiNjNhZDEwYTkxODExYTYzOGU2YTkxMjI3YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzBlZmMzNzUzOGM1NDNiZGExNmU4NzAwZmVmZjIwZWYwOTUwOGZkOGEyNTAzMDM2ZGZlYzc0NTFhZjA0OWJjOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzFlOTExMjNmYjlmZTI0NjRhYTJmNDg5NjFiNmE0MDU1NTY2ZjJhOTQyNGI1OWUyYjQ3MmVlNjM1MjgzYTRhZCJ9"
+        },
+        {
+          "resource": "repo://package.json#L9-L10",
+          "version": "repo-lines-v1:sha256:b99d5badfe9339217e2ff2f2f8c78fb472a8ae5e20a0a4371a8beb7056dfbe19:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGY3NDQxY2M0ZDY2ZjIzOGYxYjAwOGE1MTRmOGY3OTc4NDY1MTY5MjQwMTg4NzI1OTU4YmU5Y2NjZTc2MTBiOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTMyNTJkYzJjOTJlMjBmY2Q0NTU0OWFmNWZlYTdjZTU2MzE0NGEwZWNjNzQ2ZjhhYTJiNzA0MmYzMmUwZjYyMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmFlZmNiNWJhZDQ5YTBhYWJlMTE4OTgyMmRkYTQ0NGYxNDUxNjg3NjRlNTU3N2NlNjc0YmJhNTQ2NDNmZjZhOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjYwY2RhMjc4M2YzZGNhZDA2YjVhMWQwYjM4M2VlYjYwNWYzNTJhZjM1Y2RmNWE0MGU4NTk0MWU5MThkY2Q1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_231ab46f3bae4b5eb860c422a5d0b8de",
+      "statement": "The Vercel project root is the repository root, and no additional platform configuration is required beyond vercel.json.",
+      "evidence": [
+        {
+          "resource": "repo://vercel.json",
+          "version": "repo-file-v1:sha256:aa4869d775cc807bd784ab5171781e80e94e3c07922e50a196185f93b4e55d67"
+        }
+      ]
+    },
+    {
+      "id": "claim_6015994db61d4ce7a5c3b9f7eb38247a",
+      "statement": "If Hexo's public directory is changed in _config.yml, the vercel.json outputDirectory must be updated accordingly.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L31-L33",
+          "version": "repo-lines-v1:sha256:a8c3fbc36e50cd3a8bd4a83e6feb7e556df610911015ec43bde67033bb218b5a:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjg2Zjk0YWFiNWMyNGQwYTBiYThmNDA1Yjk5NzFhNTU0ZDg0MWNhZDVhZDI1ODk3NDhhZDY4MDMyYmQ4N2M5MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGRjYzA1MTBiN2ZmODc0NDg5NjJlZGJjOTNiMmMyMjc4NDYzZjIxOTZjOGIwZDM2OTEzZmZjZjU5ZGI1NTk3NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjRjZmU0NzE0YWJhZjhmYmQ3ZjQyYjE5ODczMzY5MTllZmUzMWZmZjdkZWVjZmNiZWY0NDNiMDNlYTk3MjUyNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-11T03:39:23.039Z"
+  }
+}

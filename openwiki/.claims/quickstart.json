@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:9174150f3b44e6d70487f90f3c0c5fb191db4002687230bd4bb2f8e1b29a07db",
+  "claims": [
+    {
+      "id": "claim_69a214056339456ea2ff2fc400c5ef16",
+      "statement": "The command `pnpm install` installs the project dependencies.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L12-L12",
+          "version": "repo-lines-v1:sha256:263818e0c7b46feba759ee71c803320990fff332a873fbb077ae9fec3ef970bb:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjYzODE4ZTBjN2I0NmZlYmE3NTllZTcxYzgwMzMyMDk5MGZmZjMzMmE4NzNmYmIwNzdhZTlmZWMzZWY5NzBiYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjYzODE4ZTBjN2I0NmZlYmE3NTllZTcxYzgwMzMyMDk5MGZmZjMzMmE4NzNmYmIwNzdhZTlmZWMzZWY5NzBiYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDliZmYwN2IzZjE2MjFmMGYzODVmMzE5ZGQ4OWUyMmNmYWY2NTM0NjljNWVlMGVhYTMzYzcxZTRkOTdiNjlhNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDAxM2FlMDc5NTQ1NGYwNTA1ZWI1MGFjYzUyNTFkZGJhYzhmMjQyZTYzNjA3ZjdhOWMwMTc0NDk5N2Y5MGVhYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f5290ef6e1494e248f319d2356919d1f",
+      "statement": "The command `pnpm server` starts a local preview server at http://localhost:4000.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L13-L13",
+          "version": "repo-lines-v1:sha256:0512634656288e76c2ea8f0558e7a1af568b0b93267e2010f3aced27a20015e9:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDUxMjYzNDY1NjI4OGU3NmMyZWE4ZjA1NThlN2ExYWY1NjhiMGI5MzI2N2UyMDEwZjNhY2VkMjdhMjAwMTVlOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDUxMjYzNDY1NjI4OGU3NmMyZWE4ZjA1NThlN2ExYWY1NjhiMGI5MzI2N2UyMDEwZjNhY2VkMjdhMjAwMTVlOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWY3NGM0M2I4ZWUzOGExNTZhZTQ1ZTgyZjFkM2Y4M2Q4MjAxMGVkOWZiNTRhMjlhZDk0NzFjNmE3ZjZkZWEwYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTdlNmFkYzJmM2VjNzI2Y2QzMmMyYjE4Y2M5ZDc5M2NiOWI3MjZmOTJjMDA3MTM0Nzc4M2JhNmM0MjE4ZTYzMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_dd10e8b1ad1742d4b42aaac7a52e87f6",
+      "statement": "The command `hexo new \"文章标题\"` creates a new draft in the source/_posts/ directory.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L14-L14",
+          "version": "repo-lines-v1:sha256:9a501480fd115a6cdb34590472c033622f0c28a0af257f15b5f208c741e99c62:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWE1MDE0ODBmZDExNWE2Y2RiMzQ1OTA0NzJjMDMzNjIyZjBjMjhhMGFmMjU3ZjE1YjVmMjA4Yzc0MWU5OWM2MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWE1MDE0ODBmZDExNWE2Y2RiMzQ1OTA0NzJjMDMzNjIyZjBjMjhhMGFmMjU3ZjE1YjVmMjA4Yzc0MWU5OWM2MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWUwZDc5NDM1NzdhMGQ3Y2Y3MzQ4YTU1NDYzYzRkNWI2OThlNmE0M2YxZDNmZjEwZjMwN2VkZTE0ODk3NzVlMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjA3ODc2NjI3MWYyMWZiMDRkZmM4MjY3ZTUxNDg3NTMzZjlkZjE2ZWY3ODc1ODE5ZWNhNTRiOTI1OWQ0OWRhZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fe09ca6f749740f5bc8f77092e05c205",
+      "statement": "Each article's front-matter must at least contain the fields `title` and `date`.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L17-L17",
+          "version": "repo-lines-v1:sha256:6646bbcfd22f52e21ab57002021e2383ecd0d00cb5d5a78c22c08f8549e66964:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjY0NmJiY2ZkMjJmNTJlMjFhYjU3MDAyMDIxZTIzODNlY2QwZDAwY2I1ZDVhNzhjMjJjMDhmODU0OWU2Njk2NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjY0NmJiY2ZkMjJmNTJlMjFhYjU3MDAyMDIxZTIzODNlY2QwZDAwY2I1ZDVhNzhjMjJjMDhmODU0OWU2Njk2NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTdlNmFkYzJmM2VjNzI2Y2QzMmMyYjE4Y2M5ZDc5M2NiOWI3MjZmOTJjMDA3MTM0Nzc4M2JhNmM0MjE4ZTYzMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTIxM2RlMmJmNmI0YTg4N2QwYzExMDVmMDQxZmM4N2YxMzNlOTY3N2YxZDgxOWZlMTkzMmVkNzgyZGY1MzZkYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7df9a21d54e447898d2a0de573b76c91",
+      "statement": "Inserting `<!--more-->` in the article body sets the excerpt for the homepage; otherwise the full article appears on the homepage.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L19-L19",
+          "version": "repo-lines-v1:sha256:011ae1a033b1ef5d242efa60dccb5e7d53cf0408b75d7576a90c6a035a96ff6b:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDExYWUxYTAzM2IxZWY1ZDI0MmVmYTYwZGNjYjVlN2Q1M2NmMDQwOGI3NWQ3NTc2YTkwYzZhMDM1YTk2ZmY2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDExYWUxYTAzM2IxZWY1ZDI0MmVmYTYwZGNjYjVlN2Q1M2NmMDQwOGI3NWQ3NTc2YTkwYzZhMDM1YTk2ZmY2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWM4YWNkMmIzNWE2YWVhMDJhN2NlZjIyYjVkNGMxYjJkMjNhNTNlYTI0NmI4NWIwZDAzOWZlYTM0MGViMzE2MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDVlMGFhYzY3NmY2MDE5YzIxOWQwYmQ4YzVhODQ0OTQ2Y2YxNDc1MmMwMjY0MGU2MjQ5MTUyYmI2MGRlZjZkMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f996c1608f9b4194869ac77b8d7e253d",
+      "statement": "The command `pnpm build` (equivalent to `hexo generate`) generates the static site into the public/ directory.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L24-L24",
+          "version": "repo-lines-v1:sha256:4d8ad099204295b10be4029fb0bff88e393c25223790fdcbc1b8997b22378486:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ4YWQwOTkyMDQyOTViMTBiZTQwMjlmYjBiZmY4OGUzOTNjMjUyMjM3OTBmZGNiYzFiODk5N2IyMjM3ODQ4NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ4YWQwOTkyMDQyOTViMTBiZTQwMjlmYjBiZmY4OGUzOTNjMjUyMjM3OTBmZGNiYzFiODk5N2IyMjM3ODQ4NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjA4NTQ0ZWZjYzhlMmMxYWZkMDZlZDUwMWJkNzY1NGRlMWM2MTBkMDdlYzIwMGY3MTg5NWFiYjVkZWU2ZDJlZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDJjYTgwNTUzZDY0MWJhMjEyYjgyZDYyMzAwNDU5NDBhNWI5MTA3NWI2MjBiMTAzNTIwNjM2NjJjZWZmMzc1YiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6c15b811844b471c9240ab27925d4c62",
+      "statement": "Pushing changes to the `main` branch triggers Vercel to automatically build the site using the command defined in vercel.json (`pnpm run vercel-build`).",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L27-L27",
+          "version": "repo-lines-v1:sha256:cf088b78782cccf3eb23e6d3d0acec012a28ba8ef22ef24470cafd1e7f19b142:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2YwODhiNzg3ODJjY2NmM2ViMjNlNmQzZDBhY2VjMDEyYTI4YmE4ZWYyMmVmMjQ0NzBjYWZkMWU3ZjE5YjE0MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2YwODhiNzg3ODJjY2NmM2ViMjNlNmQzZDBhY2VjMDEyYTI4YmE4ZWYyMmVmMjQ0NzBjYWZkMWU3ZjE5YjE0MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDRlNzg2YzMxMTI2Y2M1ZjUyZDY5ZmM4NTU0ODM4NjhmMzYzOWYyOGJkOGZlNWRiOTM5YzI1ZmRlYzdlY2IxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjRjZmU0NzE0YWJhZjhmYmQ3ZjQyYjE5ODczMzY5MTllZmUzMWZmZjdkZWVjZmNiZWY0NDNiMDNlYTk3MjUyNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1928d5c341c2424a8a27007f075d88dc",
+      "statement": "The vercel.json file specifies the build command as `pnpm run vercel-build` and the output directory as `public`.",
+      "evidence": [
+        {
+          "resource": "repo://vercel.json#L2-L4",
+          "version": "repo-lines-v1:sha256:67695d5f50d68ce813ad4a5b4ad585ec42d1e52ac03dbc877cbf9c8198f8fa50:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTRjZGI1YWJlNTk1ZjQ3ZmZmNWJkNzk0MTM2MDI4NGE1NzA5NjEyZGMzMTYyMTRiODM3NWMwN2QzYzMyYTUwYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTIyZmFhNTM1YmQyZWEzZDUyZTc0MWVkNDU0NDM1YjdmZTQ5ZTgzNTg2ZTk0M2Q5OGQ4MmJiZmIyNGQxZjVjNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjEsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODNlYWU3ZTZhNGQzYzcxYmNjOTYzMjhjNTE5ZmJhMjk0MWVlNDg2OTY4YTZkNjMyMmZiMDhjZWI0NGUzZWZkNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-11T03:39:23.039Z"
+  }
+}

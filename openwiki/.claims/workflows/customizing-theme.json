@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:3bdf521fd187025eacf7282ef879bcc8d6d2faa08513f6d25fb199e885b7edbe",
+  "claims": [
+    {
+      "id": "claim_aa83d65b78d94e9eae696b8cd8df45bf",
+      "statement": "The Landscape theme's _config.yml file contains custom values for banner, subtitle, hero, and links, indicating direct modifications to the theme configuration.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/_config.yml#L13-L13",
+          "version": "repo-lines-v1:sha256:c6b1af6856cdbf1edee78a5f6f246c4980b22a510d929935c9bf2a5156b1fb68:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzZiMWFmNjg1NmNkYmYxZWRlZTc4YTVmNmYyNDZjNDk4MGIyMmE1MTBkOTI5OTM1YzliZjJhNTE1NmIxZmI2OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzZiMWFmNjg1NmNkYmYxZWRlZTc4YTVmNmYyNDZjNDk4MGIyMmE1MTBkOTI5OTM1YzliZjJhNTE1NmIxZmI2OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTljODEzZjk3ZjcxNzk2OTIxZTRhZjg2NWI4YjkyZmM3MGJmMzczZjhkNjRiN2UzZjA4NmE2NzFkZWExY2FlZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWIzY2Y4YmVjOTNlNjEwODgzNWNhZTdlODdkNzBiMGYxOWM0MjQ3MTg1NjZlYjYyZjNiYmNjNWRmYzFkNjIxMSJ9"
+        },
+        {
+          "resource": "repo://themes/landscape/_config.yml#L15-L15",
+          "version": "repo-lines-v1:sha256:470eeb7a340d6937c6c225d2c4a7bc3740c16d6e00a2adc4e58204f8007ebdb5:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDcwZWViN2EzNDBkNjkzN2M2YzIyNWQyYzRhN2JjMzc0MGMxNmQ2ZTAwYTJhZGM0ZTU4MjA0ZjgwMDdlYmRiNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDcwZWViN2EzNDBkNjkzN2M2YzIyNWQyYzRhN2JjMzc0MGMxNmQ2ZTAwYTJhZGM0ZTU4MjA0ZjgwMDdlYmRiNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTBhNGJhNjY0NGY5OWYwZTQ2OWQ2NWFlMzc4YTBkNGM3YWM2ZTgyYjQ2Y2Q0MzRlZGE0ZWI2NDc4Y2UwNzc0OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODNmYmMzZGJkZmQ1MGE1YmRlNjhlNjJiOWVkM2Q0MmExNjFmMDdlNGNlY2FiY2E2MWJkYmEwZTA1OWI2ZmFmOCJ9"
+        },
+        {
+          "resource": "repo://themes/landscape/_config.yml#L17-L19",
+          "version": "repo-lines-v1:sha256:9d9556be55647b75a18ab995d890c8aab2fb24257db8ec37d26f0c112a840ed5:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTQwYTZmYjllZGM3ZWE3YjExZmZhNDM5MDE1MWFhN2MyMzBjYjE3ZjNkNTQyOTE5Y2E1ZGI0NGQxODdlZGQ5NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTM3MmY4MzcwZWI1MWIwZWQ5MWQ2NzFkYmZlMzgzZWQ3ODU5YjAzYjY3NzVhYjU2ZmZmMzU1NDgyMjE5MTA4NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWIzY2Y4YmVjOTNlNjEwODgzNWNhZTdlODdkNzBiMGYxOWM0MjQ3MTg1NjZlYjYyZjNiYmNjNWRmYzFkNjIxMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDMyZTA3ZmY3MTA4ZTY3ZDQ1NmRjMzhjN2ViMmYxMzI0ODBmY2ZjMmM4YzlhNjY0ZGQyMTc4ZGQ2NThjOGZhMSJ9"
+        },
+        {
+          "resource": "repo://themes/landscape/_config.yml#L24-L25",
+          "version": "repo-lines-v1:sha256:f1e19e5246e47c3b5e28c16f941e00dbb54803e488993c30a46d1a4c2ba9e37a:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmMwNGY3YjNjYjMzMWFlN2JkNjlhMzFjYjZhZTMyMjQ4ZDJjNmEzZmFmZGMwMTIzNDQ4Zjk4MzgzNjUwOGQ0YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDU4Mjc2YWY3NWY4N2UyMzk0ZTQxODRmMjYwN2YzMGM4NTBhYWNjN2MzMDVjMWFiODg3MjI1ZDAwMzVkMjEwNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2VkMDA0Y2IwZDllN2M1YTZiNmM1ODA1MDdmYTc5YzU4ZGExYTJjOWJkNTFjMmMxZDBjZmUzYTI4MzkwZDhlZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWQ1YWMyNDI2YWM1YThkYzA4YjVkZjllNzBlMmE5NWNkMzhlYzliM2NhODE1YTczNDg0MWZjZDMyZjllMjVhZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_83e0b3b282db4eac90263e8cfc8da0c3",
+      "statement": "The Landscape theme documentation advises against directly modifying the theme's _config.yml to prevent loss of customizations during upgrades, and recommends using _config.landscape.yml instead.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/README.md#L56-L56",
+          "version": "repo-lines-v1:sha256:9706ed893a58ed67bdb5f9a2ea3891b26976e2308cd239c9a60abcc4fc1f5178:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTcwNmVkODkzYTU4ZWQ2N2JkYjVmOWEyZWEzODkxYjI2OTc2ZTIzMDhjZDIzOWM5YTYwYWJjYzRmYzFmNTE3OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTcwNmVkODkzYTU4ZWQ2N2JkYjVmOWEyZWEzODkxYjI2OTc2ZTIzMDhjZDIzOWM5YTYwYWJjYzRmYzFmNTE3OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGIwM2MwOTMwODYyMDZjODFhMjJjZDM5YWI0YmI3ODk4Zjg2ZTY2ODQ4Mjc0N2Y1Y2E5N2FkYzU4M2MxOTcyOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjc2YTQ0YWI1NjgyOGE4YjU0M2EyNjE4MzYzMzdjNmZiZjU5NGYyODcyOTZlMzQzNmM5NTVkOTY1NTk2NGEyNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f9d81ba649a649f58a2324384beb7105",
+      "statement": "The Landscape theme includes a _extend.styl file in source/css/ intended for custom styles, which is imported by the main style.styl file.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/source/css/_extend.styl",
+          "version": "repo-file-v1:sha256:f0617683c2c9b6ee6d9ddf22b79b48d6e1d5ffbf82bf42a8871e7ae97c78aa54"
+        },
+        {
+          "resource": "repo://themes/landscape/source/css/style.styl#L69-L69",
+          "version": "repo-lines-v1:sha256:f65c9a982a6950a8b8467c1901806dfc6fbcc53cd85b85fa263172be7d4c447b:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjY1YzlhOTgyYTY5NTBhOGI4NDY3YzE5MDE4MDZkZmM2ZmJjYzUzY2Q4NWI4NWZhMjYzMTcyYmU3ZDRjNDQ3YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjY1YzlhOTgyYTY5NTBhOGI4NDY3YzE5MDE4MDZkZmM2ZmJjYzUzY2Q4NWI4NWZhMjYzMTcyYmU3ZDRjNDQ3YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWVkNGUzMzVmYzczZDUzODY5Y2NjODQ5NjQ3Y2IxNzYyYzJiMDBmMzczYTlhODIyODNlZTNlN2NkNjk2ZjIzZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODM4NDgxMTAxM2U2ODliMGE2N2NiY2QxNWE2OTc4ZDlmNWExYThiZDBkYTczOTFlNzNhMWZjNzMzMDdhYzcxMiJ9"
+        },
+        {
+          "resource": "repo://themes/landscape/source/css/style.styl#L70-L70",
+          "version": "repo-lines-v1:sha256:cb90e680af71c1de31fb943a635b7f877bf4ba148910dfe9973882fabb0e7cf4:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2I5MGU2ODBhZjcxYzFkZTMxZmI5NDNhNjM1YjdmODc3YmY0YmExNDg5MTBkZmU5OTczODgyZmFiYjBlN2NmNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2I5MGU2ODBhZjcxYzFkZTMxZmI5NDNhNjM1YjdmODc3YmY0YmExNDg5MTBkZmU5OTczODgyZmFiYjBlN2NmNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmY5YjRkODIzYzZkMmYzMmY5ZTYwMmI1NThhZTcxMTNiYjkwZTU0ZjY4MzY0OGFlNDM3NDlmNmE5OWQyNWVjNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTQ1NTNhMGNjNzhhMDIwYWMzM2EyMWQ4ZmVkMTk3MDhhMjNiMDgxMzQ4MWE2NzU0MzJkNWMyMDk3ODNjZjE4OCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1782ad493e0148a88ac5e500acd664ab",
+      "statement": "The Landscape theme provides layout templates in the layout/ directory (e.g., layout.ejs) and partials in layout/_partial/ (e.g., header.ejs) that can be overridden for customizing the site's structure.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/layout/_partial/header.ejs",
+          "version": "repo-file-v1:sha256:7faebc5b2d221c43218a29b3b728c8ffb3817c82974b7506e61aa664e6847dee"
+        },
+        {
+          "resource": "repo://themes/landscape/layout/layout.ejs",
+          "version": "repo-file-v1:sha256:804c934e260eacd22282564031380669ec1ff77612817199181695fa62dfa813"
+        }
+      ]
+    },
+    {
+      "id": "claim_09dfb99380484e8ba32fd757e79779d2",
+      "statement": "In the OpenWiki project, the workflow for theme customization involves directly editing files under themes/landscape/, as demonstrated by the customized _config.yml and the presence of custom style extensions.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/_config.yml#L13-L13",
+          "version": "repo-lines-v1:sha256:c6b1af6856cdbf1edee78a5f6f246c4980b22a510d929935c9bf2a5156b1fb68:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzZiMWFmNjg1NmNkYmYxZWRlZTc4YTVmNmYyNDZjNDk4MGIyMmE1MTBkOTI5OTM1YzliZjJhNTE1NmIxZmI2OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzZiMWFmNjg1NmNkYmYxZWRlZTc4YTVmNmYyNDZjNDk4MGIyMmE1MTBkOTI5OTM1YzliZjJhNTE1NmIxZmI2OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTljODEzZjk3ZjcxNzk2OTIxZTRhZjg2NWI4YjkyZmM3MGJmMzczZjhkNjRiN2UzZjA4NmE2NzFkZWExY2FlZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWIzY2Y4YmVjOTNlNjEwODgzNWNhZTdlODdkNzBiMGYxOWM0MjQ3MTg1NjZlYjYyZjNiYmNjNWRmYzFkNjIxMSJ9"
+        },
+        {
+          "resource": "repo://themes/landscape/source/css/_extend.styl",
+          "version": "repo-file-v1:sha256:f0617683c2c9b6ee6d9ddf22b79b48d6e1d5ffbf82bf42a8871e7ae97c78aa54"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-11T03:39:23.039Z"
+  }
+}

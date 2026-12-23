@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:b1536c242439c65a22e95dcc231d022dfe37ee426f3a0e394f9be5d0dd06e911",
+  "claims": [
+    {
+      "id": "claim_544c6bc9b3614abe9acc07965c55dcaa",
+      "statement": "Front-matter is a YAML block at the beginning of Hexo Markdown posts that specifies metadata like title, date, tags, and categories.",
+      "evidence": [
+        {
+          "resource": "repo://source/_posts/2026-06-29-%E4%B8%AA%E4%BA%BA%E8%87%AA%E7%94%A8%E4%B8%AD%E8%BD%AC%E7%AB%99.md",
+          "version": "repo-file-v1:sha256:1e4c043b92f361055dfe018a931d2402ecb579ee6c686e3f079e6e3203a462d6"
+        }
+      ]
+    },
+    {
+      "id": "claim_390211792cd04ceba1970527f13701dd",
+      "statement": "In this blog, the front-matter of posts (e.g., source/_posts/2026-06-29-个人自用中转站.md) includes fields such as title, date, updated, categories, and tags, which are used by Hexo to generate the post's metadata.",
+      "evidence": [
+        {
+          "resource": "repo://source/_posts/2026-06-29-%E4%B8%AA%E4%BA%BA%E8%87%AA%E7%94%A8%E4%B8%AD%E8%BD%AC%E7%AB%99.md",
+          "version": "repo-file-v1:sha256:1e4c043b92f361055dfe018a931d2402ecb579ee6c686e3f079e6e3203a462d6"
+        }
+      ]
+    },
+    {
+      "id": "claim_5e43cf439b84407dbd6dd5ad16539f5c",
+      "statement": "Hexo generators are plugins that create static files from source data; this blog uses hexo-generator-archive, hexo-generator-category, hexo-generator-tag, hexo-generator-index, hexo-generator-feed, hexo-generator-sitemap, and hexo-generator-searchdb.",
+      "evidence": [
+        {
+          "resource": "repo://package.json",
+          "version": "repo-file-v1:sha256:17ce2660e114e716e669a9e44c00b3135be38c35cc67b306b3200dfbe1bb67b4"
+        }
+      ]
+    },
+    {
+      "id": "claim_091e59f7a4794d84b8b1f3e28cb0c5de",
+      "statement": "The hexo-generator-archive plugin is responsible for generating yearly and monthly archive pages in the blog's public directory.",
+      "evidence": [
+        {
+          "resource": "repo://package.json",
+          "version": "repo-file-v1:sha256:17ce2660e114e716e669a9e44c00b3135be38c35cc67b306b3200dfbe1bb67b4"
+        }
+      ]
+    },
+    {
+      "id": "claim_0fd63393bc804c178064202c56e31eaa",
+      "statement": "In the Landscape theme, layout.ejs uses the url_for() helper to generate URLs for the site root and menu items, and the partial() helper to include templates such as the header, sidebar, and footer.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/layout/layout.ejs#L21-L29",
+          "version": "repo-lines-v1:sha256:8714bdeadfb7761405273ade8491375ef506085082530b0aac2eae898c196edf:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTVhMjQzZmY4N2E2Yjc5ZGM0NTY0NThhNTIzOWFkZTMyODBhMGFmOTNlM2QyZGEzYzIzMDRlYzNmNDZmZTY0MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTA1NjMwNGIwZWVhYmQ4OGFkNGNiZGQ2MGJkZjQ2NjUxYWQ4NTdhZDFlMDEwNGU0MmFiZmY2YjA0M2FlOGVhMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjE5ZmQxY2YyZDkxMDc3ZTc5NWQ0OTRjNzE0YzQ0ZjYwODZkNGFjZWYxZmYzY2M1OGY4NWJkYWE3YWQwZGExYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWE4YmY0OGI3MThlYTc3MmQ2MTMwM2I2YzE1OTU1ZTc0OTk3ZTIwOTRiMGQ2NTMyNzE4Zjg1NmMxOTlhOTUwYiJ9"
+        },
+        {
+          "resource": "repo://themes/landscape/layout/layout.ejs#L8-L16",
+          "version": "repo-lines-v1:sha256:71ad93f5117be8658733ca22529036a3ad86041d9582f8fc48c4b8a8644ea74e:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjQ4YzU1ZTMzMmQwMzNhN2UyMWIwYzYwODg1MTFlNDViMjljNjg5MTQ0NDVkZTg0NmI5MWI4ZGEwNTI3ZTAzMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdkNGE4Y2U1MDRlYjQ5OTk2MWZiNDY2ZDlhYTc5NTQ0OTBjNmFjY2ViOWMzZWQ2MzU1NDMwZjRmZDYyOTgyYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2IxZjYzMWIwNzQ3N2E0MzU1Njk4Y2EyNTVmZGVlYmVjYjJmNDBlZTYyZDZjNWIzOGViYTUyMDUwZTBjMTQ0YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTU2ZWM0MjgwOWFkNDUzZGU2M2MwMTg3ZDgwZGY4NWEyMWU0YWM3OTBjMmEwZmY4MjcxNjdlMjAzYjVlMWUwOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3f784d08aabd4fa8917578ef17ba23d6",
+      "statement": "The Landscape theme provides multiple layout files (e.g., index.ejs, post.ejs, page.ejs) that define the structure of specific page types, and the main layout.ejs uses `<%- body %>` to insert the content from these layouts.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/layout/index.ejs",
+          "version": "repo-file-v1:sha256:91e578106909e09f83cdc2ce7722f0eaaae58863771007ccfb98fa49bbceae60"
+        },
+        {
+          "resource": "repo://themes/landscape/layout/layout.ejs#L23-L23",
+          "version": "repo-lines-v1:sha256:0bd82ff37c29225b272c746f6150a9632c66cf451831466acd33e3776e202ba0:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGJkODJmZjM3YzI5MjI1YjI3MmM3NDZmNjE1MGE5NjMyYzY2Y2Y0NTE4MzE0NjZhY2QzM2UzNzc2ZTIwMmJhMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGJkODJmZjM3YzI5MjI1YjI3MmM3NDZmNjE1MGE5NjMyYzY2Y2Y0NTE4MzE0NjZhY2QzM2UzNzc2ZTIwMmJhMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTdhZWY3NmVhNTA2YWYwYmM5OTM1ZTA2Mzc0OGIyMjI0ZjAyMTgwNzM5Zjc1YWYxNWFlZjZlYmJlOTlhYzRlNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGE3OGUxNTNiZDY0ODM0ZjJhNzEyZGM1NGY2Y2JkOWVmOTYyYTViZDBkYTVkYjU0ZjJiMmMwODYwMDRiZjQyYyJ9"
+        },
+        {
+          "resource": "repo://themes/landscape/layout/page.ejs",
+          "version": "repo-file-v1:sha256:a38d920a33e18a93332f44c924a8f48468b707f00cf60b1be38b8ccab4803b0d"
+        },
+        {
+          "resource": "repo://themes/landscape/layout/post.ejs",
+          "version": "repo-file-v1:sha256:a38d920a33e18a93332f44c924a8f48468b707f00cf60b1be38b8ccab4803b0d"
+        }
+      ]
+    },
+    {
+      "id": "claim_d90a1fcd21744cbd9e08ef26b2e25df5",
+      "statement": "Hexo plugins such as renderers (e.g., hexo-renderer-marked for Markdown), the server (hexo-server), and the theme (hexo-theme-landscape) are installed via npm and extend Hexo's functionality, as listed in the blog's package.json.",
+      "evidence": [
+        {
+          "resource": "repo://package.json",
+          "version": "repo-file-v1:sha256:17ce2660e114e716e669a9e44c00b3135be38c35cc67b306b3200dfbe1bb67b4"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-11T03:39:23.039Z"
+  }
+}

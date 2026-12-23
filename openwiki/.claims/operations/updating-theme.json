@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:b1e491c4c066c85f95726a50fe716c5251869cdee45dbd897931bf4b5b0cf8e6",
+  "claims": [
+    {
+      "id": "claim_377432639a1f4dcba4b99080fa7abcf8",
+      "statement": "To update the Landscape theme to the latest version via git, navigate to the theme directory and run `git pull`.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/README.md#L47-L50",
+          "version": "repo-lines-v1:sha256:11ae0b2182057cb4b040583732ce130cc35a3ec3d8efba6786dedd7c4c0915f2:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWRlMmY1MzI4ZWU2ZTgwNTBlOGFhZmQ4ZGM4NjlhMDY5Y2Q5NTg0ZWRhYWY1NGZlNTg5ZDczYzNiN2RjZDc5OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdjMDZjNTYxZDVjMzI3MzQzNjg1MjY4YTQ2YjMzOTFmMzk5OGVlZTg5MGQyYmU1MWYwZDIxY2M0YTUzYWU2ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGI1Yjc0YmFmODA2YjA0NTQ4MjJjNmU1MTRmYzUzYWE2YjA1ZDdhYWJkMmVhNmRiOTFlMzAyZTcwZmI5NTA3NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTdkN2FmMzgwYzBkNmU2OGI3ZjRhOWFlYzVjMzA5M2QzMTc5YWQ2M2RkZDNiZDJiYTE1M2JlNmEwMTBlNjI2MyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fd17e43f68054aeca70a18ef81b3fb75",
+      "statement": "To update the Landscape theme via npm, run `npm install hexo-theme-landscape@latest`.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/README.md#L41-L43",
+          "version": "repo-lines-v1:sha256:3010803c4607e4f68b6cb3dcd3e4165575ee0ec87bf3b64ddc1caf7570661210:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGM0M2ZiODlkZDcxMzkxNzA2YmI2NTUzMzcxMzlhZTY2YWMxMGZhY2M0MjYyYmNkMjQ4YzIyOWNmMGUyNWQwNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdjMDZjNTYxZDVjMzI3MzQzNjg1MjY4YTQ2YjMzOTFmMzk5OGVlZTg5MGQyYmU1MWYwZDIxY2M0YTUzYWU2ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzE5OGE4YjE0Y2NkNjM3YjU4MGNjMjVmNzZhZTkzZTc0NzZkY2M0ZTBjZjdlMDUzOTMwY2M4ZTM5NThlNzU1YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGI1Yjc0YmFmODA2YjA0NTQ4MjJjNmU1MTRmYzUzYWE2YjA1ZDdhYWJkMmVhNmRiOTFlMzAyZTcwZmI5NTA3NCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ad4033c57ef34bb586fff599d99559f7",
+      "statement": "To prevent losing configuration changes during theme updates, do not edit the theme's default _config.yml directly; instead, copy it to your blog's root as _config.landscape.yml and modify that copy.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/README.md#L54-L56",
+          "version": "repo-lines-v1:sha256:005a12e6e0c5a9544093d8bca51868ae729f119519c85bde4340d8823c9ba45d:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTM3YWViMzI5YjYxMzgwMWRlYzRkNmEwMTI4ZGVlZTM4ZGNlMjRlN2Y2ODI0NDVlOGM1ZDFjYzFhNjBhMDc2ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTcwNmVkODkzYTU4ZWQ2N2JkYjVmOWEyZWEzODkxYjI2OTc2ZTIzMDhjZDIzOWM5YTYwYWJjYzRmYzFmNTE3OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTdkN2FmMzgwYzBkNmU2OGI3ZjRhOWFlYzVjMzA5M2QzMTc5YWQ2M2RkZDNiZDJiYTE1M2JlNmEwMTBlNjI2MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjc2YTQ0YWI1NjgyOGE4YjU0M2EyNjE4MzYzMzdjNmZiZjU5NGYyODcyOTZlMzQzNmM5NTVkOTY1NTk2NGEyNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_33acf222519b4004ad9e2dbf282b2d61",
+      "statement": "Installing the theme via git clone allows you to merge upstream changes with your local customizations, whereas installing via npm and modifying files in node_modules will cause your changes to be overwritten on update.",
+      "evidence": [
+        {
+          "resource": "repo://themes/landscape/README.md#L19-L23",
+          "version": "repo-lines-v1:sha256:299e611607c850058c0b1e2b196535c44a6ead03f0b46b26c7c6f694b0a92179:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjNiMzcwZmM5MzAxMmViYjZmZTA0YzkzZTJmNGY3ZjMzNDQ2Y2I1MTZlZGI5NmRhMDk5YzY2NTU1MTgyYjhiMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdjMDZjNTYxZDVjMzI3MzQzNjg1MjY4YTQ2YjMzOTFmMzk5OGVlZTg5MGQyYmU1MWYwZDIxY2M0YTUzYWU2ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDZmODBlZTE2NGYwZTg5N2ZlYjgyNDFkZGI4YzY2Nzg1NGZkODI2MDBmYmY0NWFlMThiMjhiMmRjMzRlOWQ3ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDE0N2ExMTM2ZjY3Njk3ZWUwYzNkYWJkNGQyMjU2NGUzNGEyNjRiM2VhNDU3NTgyNjEwYTI2ZmQ3ZWRhNDJjMiJ9"
+        },
+        {
+          "resource": "repo://themes/landscape/README.md#L41-L43",
+          "version": "repo-lines-v1:sha256:3010803c4607e4f68b6cb3dcd3e4165575ee0ec87bf3b64ddc1caf7570661210:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGM0M2ZiODlkZDcxMzkxNzA2YmI2NTUzMzcxMzlhZTY2YWMxMGZhY2M0MjYyYmNkMjQ4YzIyOWNmMGUyNWQwNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdjMDZjNTYxZDVjMzI3MzQzNjg1MjY4YTQ2YjMzOTFmMzk5OGVlZTg5MGQyYmU1MWYwZDIxY2M0YTUzYWU2ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzE5OGE4YjE0Y2NkNjM3YjU4MGNjMjVmNzZhZTkzZTc0NzZkY2M0ZTBjZjdlMDUzOTMwY2M4ZTM5NThlNzU1YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGI1Yjc0YmFmODA2YjA0NTQ4MjJjNmU1MTRmYzUzYWE2YjA1ZDdhYWJkMmVhNmRiOTFlMzAyZTcwZmI5NTA3NCJ9"
+        },
+        {
+          "resource": "repo://themes/landscape/README.md#L47-L50",
+          "version": "repo-lines-v1:sha256:11ae0b2182057cb4b040583732ce130cc35a3ec3d8efba6786dedd7c4c0915f2:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWRlMmY1MzI4ZWU2ZTgwNTBlOGFhZmQ4ZGM4NjlhMDY5Y2Q5NTg0ZWRhYWY1NGZlNTg5ZDczYzNiN2RjZDc5OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdjMDZjNTYxZDVjMzI3MzQzNjg1MjY4YTQ2YjMzOTFmMzk5OGVlZTg5MGQyYmU1MWYwZDIxY2M0YTUzYWU2ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGI1Yjc0YmFmODA2YjA0NTQ4MjJjNmU1MTRmYzUzYWE2YjA1ZDdhYWJkMmVhNmRiOTFlMzAyZTcwZmI5NTA3NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTdkN2FmMzgwYzBkNmU2OGI3ZjRhOWFlYzVjMzA5M2QzMTc5YWQ2M2RkZDNiZDJiYTE1M2JlNmEwMTBlNjI2MyJ9"
+        },
+        {
+          "resource": "repo://themes/landscape/README.md#L54-L56",
+          "version": "repo-lines-v1:sha256:005a12e6e0c5a9544093d8bca51868ae729f119519c85bde4340d8823c9ba45d:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTM3YWViMzI5YjYxMzgwMWRlYzRkNmEwMTI4ZGVlZTM4ZGNlMjRlN2Y2ODI0NDVlOGM1ZDFjYzFhNjBhMDc2ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTcwNmVkODkzYTU4ZWQ2N2JkYjVmOWEyZWEzODkxYjI2OTc2ZTIzMDhjZDIzOWM5YTYwYWJjYzRmYzFmNTE3OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTdkN2FmMzgwYzBkNmU2OGI3ZjRhOWFlYzVjMzA5M2QzMTc5YWQ2M2RkZDNiZDJiYTE1M2JlNmEwMTBlNjI2MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjc2YTQ0YWI1NjgyOGE4YjU0M2EyNjE4MzYzMzdjNmZiZjU5NGYyODcyOTZlMzQzNmM5NTVkOTY1NTk2NGEyNSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-11T03:39:23.039Z"
+  }
+}

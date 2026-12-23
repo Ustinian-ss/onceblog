@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/architecture.md": {
+      "pageVersion": "sha256:422609d7f9d7bd5659ea58c945f70fc1b25844e7dae62a61ba2b4adc4c853cd2",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "e56b7aad-3bd6-4455-a6b3-eb22030de214",
+      "gitHead": "5d8894247fccf3746122d020b7e8871d481fc83a",
+      "sourceFingerprint": "sha256:702b75ee242bca22242853dcc92af9a6f242ae824ffcab2498eeb37e5c50b837"
+    },
+    "/openwiki/concepts.md": {
+      "pageVersion": "sha256:b1536c242439c65a22e95dcc231d022dfe37ee426f3a0e394f9be5d0dd06e911",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "e56b7aad-3bd6-4455-a6b3-eb22030de214",
+      "gitHead": "5d8894247fccf3746122d020b7e8871d481fc83a",
+      "sourceFingerprint": "sha256:702b75ee242bca22242853dcc92af9a6f242ae824ffcab2498eeb37e5c50b837"
+    },
+    "/openwiki/integrations/comment-system.md": {
+      "pageVersion": "sha256:482293b9962c653fca139e04a63dc169822c5b2cf1805bfbc24cff4c63a3a57a",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "e56b7aad-3bd6-4455-a6b3-eb22030de214",
+      "gitHead": "5d8894247fccf3746122d020b7e8871d481fc83a",
+      "sourceFingerprint": "sha256:702b75ee242bca22242853dcc92af9a6f242ae824ffcab2498eeb37e5c50b837"
+    },
+    "/openwiki/integrations/rss-sitemap.md": {
+      "pageVersion": "sha256:f3cc387ba06d6772f04d7962d80ac951ac99ec218d15c4174c5b14769574c424",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "e56b7aad-3bd6-4455-a6b3-eb22030de214",
+      "gitHead": "5d8894247fccf3746122d020b7e8871d481fc83a",
+      "sourceFingerprint": "sha256:702b75ee242bca22242853dcc92af9a6f242ae824ffcab2498eeb37e5c50b837"
+    },
+    "/openwiki/integrations/search.md": {
+      "pageVersion": "sha256:3ab8cd5c946358447e8bfde5eeb74c181433dbd629387daf735f132fb9955d4a",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "e56b7aad-3bd6-4455-a6b3-eb22030de214",
+      "gitHead": "5d8894247fccf3746122d020b7e8871d481fc83a",
+      "sourceFingerprint": "sha256:702b75ee242bca22242853dcc92af9a6f242ae824ffcab2498eeb37e5c50b837"
+    },
+    "/openwiki/operations/dependency-management.md": {
+      "pageVersion": "sha256:d0de08e23a25aeb635553b4523ace7a5425915fd1a3b4805ab9aa05a359cbb8d",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "e56b7aad-3bd6-4455-a6b3-eb22030de214",
+      "gitHead": "5d8894247fccf3746122d020b7e8871d481fc83a",
+      "sourceFingerprint": "sha256:702b75ee242bca22242853dcc92af9a6f242ae824ffcab2498eeb37e5c50b837"
+    },
+    "/openwiki/operations/deployment.md": {
+      "pageVersion": "sha256:708c767ef2a9e976f083d1ca0ba84c4ecc605ee656c782dc36aa7d173581dce3",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "e56b7aad-3bd6-4455-a6b3-eb22030de214",
+      "gitHead": "5d8894247fccf3746122d020b7e8871d481fc83a",
+      "sourceFingerprint": "sha256:702b75ee242bca22242853dcc92af9a6f242ae824ffcab2498eeb37e5c50b837"
+    },
+    "/openwiki/operations/updating-theme.md": {
+      "pageVersion": "sha256:b1e491c4c066c85f95726a50fe716c5251869cdee45dbd897931bf4b5b0cf8e6",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "e56b7aad-3bd6-4455-a6b3-eb22030de214",
+      "gitHead": "5d8894247fccf3746122d020b7e8871d481fc83a",
+      "sourceFingerprint": "sha256:702b75ee242bca22242853dcc92af9a6f242ae824ffcab2498eeb37e5c50b837"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:9174150f3b44e6d70487f90f3c0c5fb191db4002687230bd4bb2f8e1b29a07db",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "e56b7aad-3bd6-4455-a6b3-eb22030de214",
+      "gitHead": "5d8894247fccf3746122d020b7e8871d481fc83a",
+      "sourceFingerprint": "sha256:702b75ee242bca22242853dcc92af9a6f242ae824ffcab2498eeb37e5c50b837"
+    },
+    "/openwiki/workflows/customizing-theme.md": {
+      "pageVersion": "sha256:3bdf521fd187025eacf7282ef879bcc8d6d2faa08513f6d25fb199e885b7edbe",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "e56b7aad-3bd6-4455-a6b3-eb22030de214",
+      "gitHead": "5d8894247fccf3746122d020b7e8871d481fc83a",
+      "sourceFingerprint": "sha256:702b75ee242bca22242853dcc92af9a6f242ae824ffcab2498eeb37e5c50b837"
+    },
+    "/openwiki/workflows/writing-post.md": {
+      "pageVersion": "sha256:cf70c57912242da43f0144435c1094d96532e51b7d0cf0c3b7a15ef246c38122",
+      "completedBy": "openwiki/0.7.2",
+      "completedRunId": "e56b7aad-3bd6-4455-a6b3-eb22030de214",
+      "gitHead": "5d8894247fccf3746122d020b7e8871d481fc83a",
+      "sourceFingerprint": "sha256:702b75ee242bca22242853dcc92af9a6f242ae824ffcab2498eeb37e5c50b837"
+    }
+  }
+}
