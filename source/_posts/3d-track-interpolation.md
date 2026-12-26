@@ -1,6 +1,7 @@
 ---
 title: 359° 到 1° 走哪边：一个 3D 轨迹插值教学演示
 date: 2026-12-23 12:30:00
+cover: /images/posts/3d-track-interpolation/cover.png
 categories:
   - 开源项目
 tags:
@@ -65,6 +66,122 @@ yaw = box_a.yaw + d * t
 2. 用同一组关键帧再跑一遍**正确归一化**的结果，逐帧比对（偏差 > 5° 计数）
 
 冒烟测试里，关闭归一化能检出 29 处异常。
+
+<div class="demo-card" data-yaw-demo>
+  <div class="demo-card__head">
+    <strong>交互演示：350° 到 0° 走哪边</strong>
+    <span class="demo-card__hint">拖动滑块，对比归一化与直接线性插值</span>
+  </div>
+  <div class="demo-card__body">
+    <canvas id="yawCanvas" class="yaw-demo__canvas" width="800" height="300" aria-label="角度插值对比示意"></canvas>
+    <div class="yaw-demo__controls">
+      <input id="yawRange" type="range" min="0" max="100" value="50" aria-label="插值进度">
+      <p class="yaw-demo__readout" id="yawReadout"></p>
+    </div>
+  </div>
+  <div class="demo-card__foot">示意图：同一组关键帧 350° → 0°，正确归一化只走 10°，直接线性插值会绕 350°。</div>
+</div>
+
+<script>
+(function () {
+  var root = document.querySelector('[data-yaw-demo]');
+  if (!root) return;
+  var canvas = root.querySelector('#yawCanvas');
+  var range = root.querySelector('#yawRange');
+  var readout = root.querySelector('#yawReadout');
+  var ctx = canvas.getContext('2d');
+
+  function varColor(name, fallback) {
+    try {
+      var v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+      return v || fallback;
+    } catch (e) { return fallback; }
+  }
+  function toRad(deg) { return deg * Math.PI / 180; }
+
+  function draw() {
+    var t = (+range.value) / 100;
+    var cssW = 800, cssH = 300;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(cssW * dpr);
+    canvas.height = Math.round(cssH * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, cssW, cssH);
+
+    var muted = varColor('--text-muted', '#94a3b8');
+    var text = varColor('--text-primary', '#e5e7eb');
+    var cy = 160, r = 78;
+    var dials = [
+      { cx: 210, correct: true,  label: '归一化后（正确）', color: '#34d399' },
+      { cx: 590, correct: false, label: '直接线性插值（错误）', color: '#f87171' }
+    ];
+
+    dials.forEach(function (d) {
+      var yaw = d.correct ? 350 + 10 * t : 350 - 350 * t;
+      var yawNorm = ((yaw % 360) + 360) % 360;
+
+      ctx.globalAlpha = 0.55;
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = muted;
+      ctx.beginPath();
+      ctx.arc(d.cx, cy, r, 0, Math.PI * 2);
+      ctx.stroke();
+
+      ctx.globalAlpha = 0.3;
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(d.cx - r - 18, cy); ctx.lineTo(d.cx + r + 18, cy);
+      ctx.moveTo(d.cx, cy - r - 18); ctx.lineTo(d.cx, cy + r + 18);
+      ctx.stroke();
+      ctx.globalAlpha = 1;
+      ctx.lineWidth = 8;
+      ctx.lineCap = 'round';
+      ctx.strokeStyle = d.color;
+      ctx.beginPath();
+      if (d.correct) {
+        ctx.arc(d.cx, cy, r, toRad(-350), toRad(-360), true);
+      } else {
+        ctx.arc(d.cx, cy, r, toRad(-350), toRad(0), false);
+      }
+      ctx.stroke();
+      ctx.lineWidth = 2;
+      ctx.lineCap = 'butt';
+
+      var rad = -toRad(yaw);
+      var mx = d.cx + r * Math.cos(rad);
+      var my = cy + r * Math.sin(rad);
+      ctx.beginPath();
+      ctx.arc(mx, my, 7, 0, Math.PI * 2);
+      ctx.fillStyle = d.color;
+      ctx.fill();
+
+      ctx.textAlign = 'center';
+      ctx.fillStyle = text;
+      ctx.font = '600 16px "Microsoft YaHei UI", "PingFang SC", sans-serif';
+      ctx.fillText(d.label, d.cx, 34);
+      ctx.font = '12px "Microsoft YaHei UI", sans-serif';
+      ctx.fillStyle = muted;
+      ctx.fillText('350° → 0°', d.cx, cy - r - 26);
+      ctx.font = '600 15px Consolas, "Courier New", monospace';
+      ctx.fillStyle = d.color;
+      ctx.fillText(yawNorm.toFixed(1) + '°', d.cx, cy + r + 32);
+    });
+
+    readout.textContent =
+      't = ' + t.toFixed(2) + '\n' +
+      '正确：350° + 10° × t → ' + (350 + 10 * t).toFixed(1) + '°（走最短 10°）\n' +
+      '错误：350° − 350° × t → ' + (350 - 350 * t).toFixed(1) + '°（绕 350°）';
+  }
+
+  range.addEventListener('input', draw);
+  if (window.MutationObserver) {
+    new MutationObserver(draw).observe(document.documentElement, {
+      attributes: true, attributeFilter: ['data-theme']
+    });
+  }
+  draw();
+})();
+</script>
 
 ## 四、第二个坑：样条里的角度
 

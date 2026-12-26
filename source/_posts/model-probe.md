@@ -1,6 +1,7 @@
 ---
 title: model-probe：批量探测 OpenAI 兼容模型的连通性
 date: 2026-09-27 11:00:00
+cover: /images/posts/model-probe/cover.png
 categories:
   - 开源项目
 tags:
@@ -47,6 +48,119 @@ tags:
 GUI 用 PySide6 写，测试任务丢进线程池并发执行，多 Provider、多模型可以一起跑。界面实时刷新状态，跑完一键导出 CSV。
 
 用 GUI 而不是纯 CLI，是因为这个工具的使用场景是「打开、扫一眼、挑一个能用的」——表格形式的实时状态比滚动日志直观得多。
+
+<div class="demo-card" data-probe-demo>
+  <div class="demo-card__head">
+    <strong>交互演示：批量探测</strong>
+    <span class="demo-card__hint">点击「开始测试」，看状态 / 延迟 / 流式结果如何逐行刷新</span>
+  </div>
+  <div class="demo-card__body">
+    <div class="probe-demo__bar">
+      <div class="probe-demo__summary" data-probe-summary>等待开始 · 共 5 个模型</div>
+      <div>
+        <button class="demo-btn demo-btn--primary" type="button" data-probe-start>开始测试</button>
+        <button class="demo-btn" type="button" data-probe-reset>重置</button>
+      </div>
+    </div>
+    <div class="probe-table-wrap">
+      <table class="probe-table">
+        <thead>
+          <tr><th>模型</th><th>状态</th><th>延迟</th><th>流式</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="mono">deepseek-ai/deepseek-r1</td><td><span class="probe-state probe-state--wait" data-state>待测</span></td><td class="mono" data-latency>—</td><td data-stream>—</td></tr>
+          <tr><td class="mono">qwen/qwen2.5-72b-instruct</td><td><span class="probe-state probe-state--wait" data-state>待测</span></td><td class="mono" data-latency>—</td><td data-stream>—</td></tr>
+          <tr><td class="mono">meta/llama-3.1-405b-instruct</td><td><span class="probe-state probe-state--wait" data-state>待测</span></td><td class="mono" data-latency>—</td><td data-stream>—</td></tr>
+          <tr><td class="mono">google/gemma-2-27b-it</td><td><span class="probe-state probe-state--wait" data-state>待测</span></td><td class="mono" data-latency>—</td><td data-stream>—</td></tr>
+          <tr><td class="mono">mistralai/mixtral-8x22b</td><td><span class="probe-state probe-state--wait" data-state>待测</span></td><td class="mono" data-latency>—</td><td data-stream>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="demo-card__foot">交互演示使用模拟数据，不会发起真实请求；真实工具会对每个模型的 /chat/completions 发起并发探测并导出 CSV。</div>
+</div>
+
+<script>
+(function () {
+  var root = document.querySelector('[data-probe-demo]');
+  if (!root) return;
+  var rows = root.querySelectorAll('tbody tr');
+  var summary = root.querySelector('[data-probe-summary]');
+  var startBtn = root.querySelector('[data-probe-start]');
+  var resetBtn = root.querySelector('[data-probe-reset]');
+  var plans = [
+    { ok: true,  ms: [90, 180],   stream: '流式' },
+    { ok: true,  ms: [180, 330],  stream: '流式' },
+    { ok: false, error: '超时',   ms: [0, 0], stream: '—' },
+    { ok: true,  ms: [240, 380],  stream: '非流式' },
+    { ok: false, error: '401',    ms: [0, 0], stream: '—' }
+  ];
+  var timers = [];
+  var runId = 0;
+
+  function setState(row, kind, text) {
+    var el = row.querySelector('[data-state]');
+    if (!el) return;
+    el.className = 'probe-state probe-state--' + kind;
+    el.textContent = text;
+  }
+
+  function reset() {
+    runId += 1;
+    timers.forEach(function (t) { clearTimeout(t); });
+    timers = [];
+    Array.prototype.forEach.call(rows, function (row) {
+      setState(row, 'wait', '待测');
+      row.querySelector('[data-latency]').textContent = '—';
+      row.querySelector('[data-stream]').textContent = '—';
+    });
+    summary.textContent = '等待开始 · 共 ' + rows.length + ' 个模型';
+  }
+
+  function start() {
+    reset();
+    var myRun = runId;
+    var done = 0;
+    var okCount = 0;
+    var failCount = 0;
+    Array.prototype.forEach.call(rows, function (row, i) {
+      setState(row, 'run', '测试中…');
+    });
+    summary.textContent = '探测中 0/' + rows.length;
+
+    Array.prototype.forEach.call(rows, function (row, i) {
+      var plan = plans[i] || plans[plans.length - 1];
+      var delay = 350 + i * 260 + Math.random() * 500;
+      var timer = setTimeout(function () {
+        if (myRun !== runId) return;
+        done += 1;
+        if (plan.ok) {
+          okCount += 1;
+          var lo = plan.ms[0], hi = plan.ms[1];
+          var ms = Math.round(lo + Math.random() * (hi - lo));
+          setState(row, 'ok', '可用');
+          row.querySelector('[data-latency]').textContent = ms + ' ms';
+          row.querySelector('[data-stream]').textContent = plan.stream;
+        } else {
+          failCount += 1;
+          setState(row, 'fail', '失败');
+          row.querySelector('[data-latency]').textContent = plan.error;
+          row.querySelector('[data-stream]').textContent = '—';
+        }
+        if (done === rows.length) {
+          summary.textContent = '完成 · 可用 ' + okCount + ' · 失败 ' + failCount;
+        } else {
+          summary.textContent = '探测中 ' + done + '/' + rows.length;
+        }
+      }, delay);
+      timers.push(timer);
+    });
+  }
+
+  if (startBtn) startBtn.addEventListener('click', start);
+  if (resetBtn) resetBtn.addEventListener('click', reset);
+})();
+</script>
 
 ## 四、key-manager：Key 不该以明文出现
 

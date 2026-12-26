@@ -1,6 +1,7 @@
 ---
 title: PhoneMirror：把 scrcpy 塞进一个 exe，双击就能投屏
 date: 2026-12-23 11:30:00
+cover: /images/posts/phone-mirror/ui.webp
 categories:
   - 开源项目
 tags:
@@ -13,6 +14,24 @@ tags:
 > scrcpy 本身很好用，难的是让不写命令行的人也能用：插上 USB、点一下「开启无线」，之后填个 IP 就能投屏。于是把 scrcpy 运行时、adb、一个 WinForms 面板全压进了一个 exe。
 
 <!--more-->
+
+<div class="demo-card">
+  <div class="demo-card__head"><strong>单文件 exe 的启动流程</strong><span class="demo-card__hint">从双击到出画面，中间只有四步</span></div>
+  <div class="demo-card__body">
+    <div class="flow-steps">
+      <span>PhoneMirror.exe</span>
+      <i>→</i>
+      <span>读取内置 payload.zip</span>
+      <i>→</i>
+      <span>SHA256 校验</span>
+      <i>→</i>
+      <span>解压到 <code>%LOCALAPPDATA%</code></span>
+      <i>→</i>
+      <span>拉起 adb / scrcpy</span>
+    </div>
+  </div>
+  <div class="demo-card__foot">界面截图见文首封面（本机 IP 与本机路径已打码）。</div>
+</div>
 
 ## 一、问题不在投屏，在流程
 

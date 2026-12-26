@@ -1,6 +1,7 @@
 ---
 title: docpix：把 34 个文档操作装进本地服务，引擎全部独立进程
 date: 2026-12-23 10:30:00
+cover: /images/posts/docpix/home.webp
 categories:
   - 开源项目
 tags:
@@ -13,6 +14,20 @@ tags:
 > 图片互转、PDF 合并拆分加密、Office 互转、Markdown 转 PDF、扫描件 OCR —— 一个本机跑的服务，产物留在自己的目录里。上传即转，不联网，不上云。
 
 <!--more-->
+
+<div class="shot-tabs" data-shot-tabs>
+  <div class="shot-tabs__bar" role="tablist" aria-label="docpix 界面截图">
+    <button class="shot-tabs__btn is-active" type="button" role="tab" aria-selected="true" data-shot="pdf">PDF</button>
+    <button class="shot-tabs__btn" type="button" role="tab" aria-selected="false" data-shot="ocr">OCR</button>
+    <button class="shot-tabs__btn" type="button" role="tab" aria-selected="false" data-shot="jobs">任务</button>
+    <button class="shot-tabs__btn" type="button" role="tab" aria-selected="false" data-shot="dark">深色模式</button>
+  </div>
+  <div class="shot-tabs__panel is-active" data-shot-panel="pdf" role="tabpanel"><img src="/images/posts/docpix/pdf.webp" alt="" loading="lazy"></div>
+  <div class="shot-tabs__panel" data-shot-panel="ocr" role="tabpanel" hidden><img src="/images/posts/docpix/ocr.webp" alt="" loading="lazy"></div>
+  <div class="shot-tabs__panel" data-shot-panel="jobs" role="tabpanel" hidden><img src="/images/posts/docpix/jobs.webp" alt="" loading="lazy"></div>
+  <div class="shot-tabs__panel" data-shot-panel="dark" role="tabpanel" hidden><img src="/images/posts/docpix/dark.webp" alt="" loading="lazy"></div>
+  <p class="shot-tabs__note">六个标签页：图片 / PDF / 转换 / OCR / 任务 / 系统。截图来自本机实际界面（首页见封面），支持文件夹拖入与深色模式。</p>
+</div>
 
 ## 一、定位先说清楚
 

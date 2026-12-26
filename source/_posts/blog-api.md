@@ -1,6 +1,7 @@
 ---
 title: 用 FastAPI 写博客后端：功能是三层，剩下的都是边界
 date: 2026-12-23 11:00:00
+cover: /images/posts/blog-api/swagger.webp
 categories:
   - 开源项目
 tags:
@@ -95,6 +96,64 @@ uvicorn app.main:app --reload
 - 根路径：`/api/v1`，健康检查 `GET /health`，文档 `http://127.0.0.1:8000/docs`
 - 测试：`pytest`
 - 数据库文件 `*.db`、`uploads/`、`.venv/` 都不入库
+
+<div class="shot-tabs" data-shot-tabs>
+  <div class="shot-tabs__bar" role="tablist" aria-label="接口示例">
+    <button class="shot-tabs__btn is-active" type="button" role="tab" aria-selected="true" data-shot="login">POST /auth/login</button>
+    <button class="shot-tabs__btn" type="button" role="tab" aria-selected="false" data-shot="posts">GET /posts/</button>
+    <button class="shot-tabs__btn" type="button" role="tab" aria-selected="false" data-shot="refresh">POST /auth/refresh</button>
+  </div>
+  <div class="shot-tabs__panel is-active" data-shot-panel="login" role="tabpanel">
+    <div class="api-example">
+      <pre class="demo-code"><code>POST /api/v1/auth/login
+Content-Type: application/json
+
+{
+  "username": "demo",
+  "password": "demo-password"
+}</code></pre>
+      <pre class="demo-code"><code>200 OK
+
+{
+  "access_token": "eyJ...",
+  "refresh_token": "eyJ...",
+  "token_type": "bearer"
+}</code></pre>
+    </div>
+  </div>
+  <div class="shot-tabs__panel" data-shot-panel="posts" role="tabpanel" hidden>
+    <div class="api-example">
+      <pre class="demo-code"><code>GET /api/v1/posts/?page=1&amp;page_size=10</code></pre>
+      <pre class="demo-code"><code>200 OK
+
+{
+  "items": [ { "id": 1, "slug": "hello", "title": "Hello" } ],
+  "total": 1,
+  "page": 1,
+  "page_size": 10,
+  "total_pages": 1
+}</code></pre>
+    </div>
+  </div>
+  <div class="shot-tabs__panel" data-shot-panel="refresh" role="tabpanel" hidden>
+    <div class="api-example">
+      <pre class="demo-code"><code>POST /api/v1/auth/refresh
+Content-Type: application/json
+
+{
+  "refresh_token": "eyJ..."
+}</code></pre>
+      <pre class="demo-code"><code>200 OK
+
+{
+  "access_token": "eyJ...",
+  "refresh_token": "eyJ...",
+  "token_type": "bearer"
+}</code></pre>
+    </div>
+  </div>
+  <p class="shot-tabs__note">字段示意：响应结构与 OpenAPI 一致，令牌已截断；刷新令牌只从请求体读取。</p>
+</div>
 
 ## 八、已知边界
 

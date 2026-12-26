@@ -1,6 +1,7 @@
 ---
 title: SongWave 声浪：用 Electron + 原生 JavaScript 写一个桌面音乐播放器
 date: 2026-09-27 10:00:00
+cover: /images/posts/songwave/app.webp
 categories:
   - 开源项目
 tags:
@@ -12,6 +13,11 @@ tags:
 > 在线搜歌能放、播放失败自动换源、能挂 Wallpaper Engine 壁纸、还带 10 段 EQ 和逐字桌面歌词 —— 一个不依赖任何第三方播放器桌面端的独立实现。本文记录它的架构分层、几个关键实现，以及为什么最终做到了「不用网络、不启动 Electron 也能跑完 338 条断言」。
 
 <!--more-->
+
+<figure class="post-figure">
+  <img src="/images/posts/songwave/ring.webp" alt="" loading="lazy">
+  <figcaption>3D 地面光环：圆环逐段投影到音域地形斜面，近处粗亮、远处细暗；v2.1.3 起可调大小与触发方式</figcaption>
+</figure>
 
 ## 一、为什么不用前端框架
 

@@ -1,6 +1,7 @@
 ---
 title: 用 Web Audio + Canvas 做音域地形可视化：Song-Life 实现笔记
 date: 2026-09-27 10:30:00
+cover: /images/posts/song-life/terrain.webp
 categories:
   - 开源项目
 tags:
@@ -12,6 +13,16 @@ tags:
 > 播放任意音乐，屏幕上 48×48 的光柱网格随频谱起伏、发光 —— 中心是低频，边缘是高频，鼓点砸下来时会有一圈脉冲扩散出去。这篇笔记记录地形映射、渲染回退和多端复用的几个决定。
 
 <!--more-->
+
+<div class="shot-tabs" data-shot-tabs>
+  <div class="shot-tabs__bar" role="tablist" aria-label="Song-Life 色彩主题">
+    <button class="shot-tabs__btn is-active" type="button" role="tab" aria-selected="true" data-shot="nebula">星云</button>
+    <button class="shot-tabs__btn" type="button" role="tab" aria-selected="false" data-shot="aurora">极光</button>
+  </div>
+  <div class="shot-tabs__panel is-active" data-shot-panel="nebula" role="tabpanel"><img src="/images/posts/song-life/theme-nebula.webp" alt="" loading="lazy"></div>
+  <div class="shot-tabs__panel" data-shot-panel="aurora" role="tabpanel" hidden><img src="/images/posts/song-life/theme-aurora.webp" alt="" loading="lazy"></div>
+  <p class="shot-tabs__note">点击切换主题：同一套音域地形，只改色相/饱和度/明度参数；整体界面见文首封面。</p>
+</div>
 
 ## 一、目标：把声音变成地形
 

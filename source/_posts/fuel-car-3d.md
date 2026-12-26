@@ -1,6 +1,7 @@
 ---
 title: 燃油车 3D 拆解：用程序化建模搭一个内燃机实验室
 date: 2026-12-23 10:00:00
+cover: /images/posts/fuel-car-3d/overview.webp
 categories:
   - 开源项目
 tags:
@@ -36,6 +37,22 @@ tags:
 
 章节之间靠镜头补间和图层显隐衔接，键盘 `1`~`5` 直接跳转，`E` 一键拆解，`R` 复位，点击任意部件或标注打开右侧部件档案。所有标注都挂在一个统一的标注系统上，每帧按投影位置更新屏幕坐标。
 
+<figure class="post-figure">
+  <img src="/images/posts/fuel-car-3d/exploded.webp" alt="" loading="lazy">
+  <figcaption>整车一键拆解：覆盖件、座舱、车轮、车身、底盘分成多层，底部滑杆连续控制爆炸程度</figcaption>
+</figure>
+
+<div class="post-figure-row">
+  <figure class="post-figure">
+    <img src="/images/posts/fuel-car-3d/engine.webp" alt="" loading="lazy">
+    <figcaption>发动机总成：半透明缸体/缸盖，DOHC、气门、活塞、曲轴与涡轮可点选</figcaption>
+  </figure>
+  <figure class="post-figure">
+    <img src="/images/posts/fuel-car-3d/cycle.webp" alt="" loading="lazy">
+    <figcaption>四冲程做功：720° 循环 + 四缸状态表实时显示行程、相位、压力、温度</figcaption>
+  </figure>
+</div>
+
 ## 三、四冲程不是「循环播放动画」
 
 这里最容易做假：随便放一段活塞上下运动的循环，看起来也像那么回事。但真要经得起看，几件事必须对得上。
@@ -62,6 +79,11 @@ const pistonY = CRANK_R * Math.cos(phi)
 
 **配气机构同步。** 凸轮轴按曲轴的一半角速度转，气门升程在对应行程窗口内开合。活塞、气门、火花塞、曲轴在同一个 720° 相位下被统一驱动。
 
+<figure class="post-figure">
+  <img src="/images/posts/fuel-car-3d/engine-exploded.webp" alt="" loading="lazy">
+  <figcaption>发动机爆炸视图：缸体、缸盖、配气、曲柄连杆与涡轮分层展开</figcaption>
+</figure>
+
 ## 四、混动切换共用同一副底盘
 
 ICE / HEV / PHEV 三种形式不是三套独立场景，而是**同一套底盘 + 一个 P2 电机 + 一个可缩放电池包**：
@@ -71,6 +93,18 @@ ICE / HEV / PHEV 三种形式不是三套独立场景，而是**同一套底盘 
 - 插电混动：约 18 kWh 电池包，体积明显变大，车身侧面露出充电口
 
 能量回收打开时，原本从飞轮向后轮流动的橙色脉冲在制动阶段掉头变绿；差速锁打开时，左右后轮的转速差被强制归零。这些状态都在同一个每帧循环里更新，没有另做动画片段。
+
+<div class="shot-tabs" data-shot-tabs>
+  <div class="shot-tabs__bar" role="tablist" aria-label="三种动力形式">
+    <button class="shot-tabs__btn is-active" type="button" role="tab" aria-selected="true" data-shot="ice">纯燃油 ICE</button>
+    <button class="shot-tabs__btn" type="button" role="tab" aria-selected="false" data-shot="hev">油电混动 HEV</button>
+    <button class="shot-tabs__btn" type="button" role="tab" aria-selected="false" data-shot="phev">插电混动 PHEV</button>
+  </div>
+  <div class="shot-tabs__panel is-active" data-shot-panel="ice" role="tabpanel"><img src="/images/posts/fuel-car-3d/hybrid-ice.webp" alt="" loading="lazy"></div>
+  <div class="shot-tabs__panel" data-shot-panel="hev" role="tabpanel" hidden><img src="/images/posts/fuel-car-3d/hybrid-hev.webp" alt="" loading="lazy"></div>
+  <div class="shot-tabs__panel" data-shot-panel="phev" role="tabpanel" hidden><img src="/images/posts/fuel-car-3d/hybrid-phev.webp" alt="" loading="lazy"></div>
+  <p class="shot-tabs__note">点击切换：同一副底盘，电池包体积随动力形式变化；PHEV 页同时展示了能量回收与后桥差速锁。</p>
+</div>
 
 ## 五、一个细节：诚实标注边界
 
